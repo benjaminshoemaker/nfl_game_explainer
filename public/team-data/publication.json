@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "throughWeek": 10,
-  "archive": "/team-data/20261117T234934601687Z-weekly",
-  "publishedAt": "2026-11-17T23:49:37.897307+00:00",
-  "htmlSha256": "f2e27f0b6633a382e873154114c0c1052fdac7f966e891048adcde86cd614e09",
+  "throughWeek": 11,
+  "archive": "/team-data/20261125T011900904335Z-weekly",
+  "publishedAt": "2026-11-25T01:19:03.811309+00:00",
+  "htmlSha256": "ca962e53d63914eeeefcb08ca08fccdcf3cb2d891b01680f3f40aa2dfae3ad4b",
   "modelSha256": "8182eab048a85c6ea3a0936231a04d451c7ea85183588b08f83f208e83e46d92",
-  "sourceArchiveChecksumsSha256": "2a07ac8617406ff278a8e6305958ae13e3831fad407e5456fcfb18d78971572e"
+  "sourceArchiveChecksumsSha256": "4beb9119750233181da4d26bc42c25db9c69c1dd60c790a03595ad1b921a70db"
 }

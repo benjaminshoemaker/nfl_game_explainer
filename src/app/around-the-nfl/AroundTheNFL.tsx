@@ -45,8 +45,7 @@ function More({ expanded, onClick, label, collapsedLabel, controls }: {
   return <button type="button" className="more" aria-expanded={expanded} aria-controls={controls} onClick={onClick}>{expanded ? collapsedLabel : label}</button>;
 }
 function Header() {
-  return <><header><div className="masthead"><Link className="brandLink" href="/">NFL Win Delta</Link> <span className="slash">/</span></div>
-    <nav aria-label="Main navigation"><Link href="/">Games</Link><Link href="/teams">Teams</Link><Link href="/power-rankings">Power rankings</Link><Link href="/around-the-nfl" aria-current="page">Around the NFL</Link></nav></header>
+  return <>
     <div className="intro"><div className="eyebrow">The Sunday edition · Around the league</div><h1>Around the NFL</h1><p>The week’s biggest changes in win probability, with the plays and game situations behind them.</p></div></>;
 }
 

@@ -46,3 +46,47 @@ test('season and route changes retain notices, controls and sort state',()=>{
   w.eval("delete power().componentWeights.success_rate;render()");sort(w,'influence');const last=[...w.document.querySelectorAll('#team-report .row')].at(-1);assert.equal(last.dataset.component,'success_rate');assert.match(last.textContent,/Unavailable/);
  }finally{w.close();}
 });
+test('global navigation matches React destinations across team routes',()=>{
+ const links=JSON.parse(readFileSync(path.join(root,'public/site-navigation.json')));
+ const dom=page(),w=dom.window;
+ try{
+  for(const [route,active] of [['teams','/teams'],['team/SEA','/teams'],['power','/power-rankings'],['results','/power-rankings'],['method','/teams']]){
+   w.location.hash=route;w.eval('render()');
+   const nav=w.document.querySelector('nav[aria-label="Main navigation"]');
+   assert.deepEqual([...nav.querySelectorAll('a')].map(a=>({href:a.getAttribute('href'),label:a.textContent})),links);
+   assert.equal(nav.querySelectorAll('[aria-current="page"]').length,1);
+   assert.equal(nav.querySelector('[aria-current="page"]').getAttribute('href'),active);
+   assert.ok(w.document.querySelector('link[href="/site-header.css"]'));
+   assert.ok(w.document.querySelector('.team-subnav a[href="#method"]'));
+   assert.ok(w.document.querySelector('.team-subnav a[href="#results"]'));
+  }
+ }finally{w.close();}
+});
+test('season Vegas comparison reconciles with saved forecasts and handles unavailable data',()=>{
+ const dom=page(),w=dom.window;
+ try{
+  w.location.hash='power';w.eval('render()');
+  const e=w.eval('WEEKLY.prospective');
+  const matched=e.games.filter(g=>Number.isFinite(g.vegas));
+  for(const key of ['model','vegas']){
+   const errors=matched.map(g=>g[key]-g.actual);
+   const mae=errors.reduce((s,x)=>s+Math.abs(x),0)/errors.length;
+   const rmse=Math.sqrt(errors.reduce((s,x)=>s+x*x,0)/errors.length);
+   assert.ok(Math.abs(mae-e.metrics[key].mae)<1e-9);
+   assert.ok(Math.abs(rmse-e.metrics[key].rmse)<1e-9);
+   assert.equal(e.metrics[key].winnerCorrect,matched.filter(g=>g[key]*g.actual>0).length);
+   const text=w.document.querySelector('.season-performance').textContent;
+   assert.ok(text.includes(mae.toFixed(2)));
+   assert.ok(text.includes(rmse.toFixed(2)));
+   assert.ok(text.includes(e.metrics[key].winnerCorrect+'/'+e.metrics[key].winnerGames));
+  }
+  const weeks=matched.map(g=>Number(g.gameId.split('_')[1]));
+  const scope=w.document.querySelector('.performance-scope').textContent;
+  assert.ok(scope.includes(matched.length+' completed games'));
+  assert.ok(scope.includes('Weeks '+Math.min(...weeks)+'–'+Math.max(...weeks)));
+  w.eval("year='2025';render()");assert.equal(w.document.querySelector('.season-performance'),null);
+  w.eval("year='2026';WEEKLY.prospective.metrics.vegas.games=0;render()");
+  assert.match(w.document.querySelector('.season-performance').textContent,/comparison will appear/);
+  assert.equal(w.document.querySelector('.performance-table'),null);
+ }finally{w.close();}
+});

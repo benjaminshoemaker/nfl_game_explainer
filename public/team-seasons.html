@@ -26,7 +26,21 @@ header,main{max-width:1320px;background:#fff}header{padding:22px 32px}.masthead{
 .feedback-footer{max-width:1320px;margin:0 auto;padding:16px 32px 60px;display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;border-top:1px solid var(--line);background:#fff;font:400 13px/1.5 'Public Sans',sans-serif;color:var(--muted)}
 .feedback-footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:650px){.feedback-footer{padding:12px 20px 60px}}
-</style><header><a class="masthead" href="/" aria-label="NFL Win Delta home">NFL Win Delta</a><nav><a href="#teams">Teams</a><a href="#power">Power rankings</a><a href="#method">Methodology</a><a href="/around-the-nfl">Around the NFL</a></nav></header><main><div class="toolbar"><label>Season <select id="season" data-analytics-event="season_selected"></select></label><span id="cutoff" class="muted"></span></div><div id="freshness"></div><div id="app"></div><footer>nflverse · Completed regular-season games · Dated source snapshots · Pregame forecasts labeled separately</footer></main><footer class="feedback-footer"><a id="send-feedback" data-analytics-event="feedback_opened" href="mailto:ben.shoemaker.xyz@gmail.com?subject=NFL%20Win%20Delta%20feedback">Send feedback</a><span>Opens your email app with page details and available session IDs.</span></footer>
+
+.season-performance{margin:24px 0 32px;padding:20px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.season-performance h2{font-size:26px;margin:0 0 8px;padding:0;border:0}
+.season-performance p{font-size:14px;line-height:1.6;margin:12px 0}
+.season-performance .performance-scope{color:var(--muted);margin:0 0 12px}
+.season-performance .performance-table{table-layout:fixed;max-width:720px}
+.season-performance .performance-table th,.season-performance .performance-table td{padding:12px 10px;text-align:right;vertical-align:top}
+.season-performance .performance-table th:first-child{width:44%;text-align:left}
+.season-performance .performance-table td{font-size:20px;font-weight:600}
+.season-performance .performance-table small{font-size:12px;font-weight:400;margin-top:4px}
+.season-performance .performance-note{color:var(--muted)}
+.season-performance details{margin:12px 0;padding:0;border:0;max-width:850px}
+.season-performance summary{min-height:44px;padding:10px 0;display:list-item}
+@media(max-width:650px){.season-performance h2{font-size:24px}.season-performance .performance-table th,.season-performance .performance-table td{padding:10px 6px}.season-performance .performance-table th{font-size:12px}.season-performance .performance-table td{font-size:18px}}
+</style><link rel="stylesheet" href="/site-header.css"><header class="site-header"><a class="site-brand" href="/" aria-label="NFL Win Delta home">NFL Win Delta</a><nav class="site-nav" aria-label="Main navigation"><a href="/">Games</a><a href="/teams">Teams</a><a href="/power-rankings">Power rankings</a><a href="/around-the-nfl">Around the NFL</a></nav></header><main><nav class="team-subnav" aria-label="Team analysis"><a href="#teams">Team overview</a><a href="#results">Prediction results</a><a href="#method">Methodology</a></nav><div class="toolbar"><label>Season <select id="season" data-analytics-event="season_selected"></select></label><span id="cutoff" class="muted"></span></div><div id="freshness"></div><div id="app"></div><footer>nflverse · Completed regular-season games · Dated source snapshots · Pregame forecasts labeled separately</footer></main><footer class="feedback-footer"><a id="send-feedback" data-analytics-event="feedback_opened" href="mailto:ben.shoemaker.xyz@gmail.com?subject=NFL%20Win%20Delta%20feedback">Send feedback</a><span>Opens your email app with page details and available session IDs.</span></footer>
 <script type="module">
 import { feedbackUrl } from '/feedback.js';
 const feedbackLink = document.querySelector('#send-feedback');
@@ -134,9 +148,28 @@ function weeklyFreshness(){
 }
 function predictionSummary(){
  if(!WEEKLY||String(WEEKLY.manifest.season)!==String(year))return '';
- const model=WEEKLY.prospective?.metrics?.model,baseline=WEEKLY.prospective?.metrics?.pointBaseline;
- const ready=model?.games>0&&Number.isFinite(model.mae)&&baseline?.games===model.games&&Number.isFinite(baseline.mae);
- return `<aside class="prediction-summary" aria-label="Prediction accuracy"><p>${ready?`<strong>${model.games} games evaluated</strong> · ${model.mae.toFixed(2)}-point average error · adjusted point-differential baseline: ${baseline.mae.toFixed(2)}`:'Pregame prediction results are not available yet.'}</p><p class="muted">${WEEKLY.manifest.season} saved pregame forecasts · lower error is better. <a href="#results">Prediction results →</a> · <a href="#method">How the ratings work</a></p></aside>`;
+ const e=WEEKLY.prospective,model=e?.metrics?.model,vegas=e?.metrics?.vegas;
+ const matched=(e?.games||[]).filter(g=>Number.isFinite(g.vegas)&&Number.isFinite(g.model)&&Number.isFinite(g.actual));
+ const ready=model?.games>0&&model.games===vegas?.games&&model.games===matched.length&&[model.mae,vegas.mae,model.rmse,vegas.rmse].every(Number.isFinite);
+ if(!ready)return '<section class="season-performance"><h2>This season’s forecasts vs. Vegas</h2><p>A comparison will appear when saved pregame forecasts have final scores and matching closing spreads.</p></section>';
+ const weeks=[...new Set(matched.map(g=>Number(String(g.gameId).split('_')[1])).filter(w=>Number.isInteger(w)&&w>0))].sort((a,b)=>a-b);
+ const scope=weeks.length?' · '+(weeks.length===1?'Week '+weeks[0]:'Weeks '+weeks[0]+'–'+weeks.at(-1)):'';
+ const gap=model.mae-vegas.mae;
+ const verdict=Math.abs(gap)<.005?'The model and Vegas have the same average margin error to two decimal places.':(gap>0?'Vegas':'Our model')+' has been closer to the final margin by '+Math.abs(gap).toFixed(2)+' points per game on average.';
+ const winner=m=>m.winnerGames>0?m.winnerCorrect+'/'+m.winnerGames+'<small>'+(100*m.winnerCorrect/m.winnerGames).toFixed(1)+'%</small>':'No decisive games';
+ return '<section class="season-performance" aria-labelledby="season-performance-heading"><h2 id="season-performance-heading">'+WEEKLY.manifest.season+' forecasts vs. Vegas</h2>'+
+ '<p class="performance-scope">'+matched.length+' completed games'+scope+' · saved pregame forecasts only</p><p>'+verdict+'</p>'+
+ '<div class="scroll"><table class="performance-table"><thead><tr><th scope="col">Measure</th><th scope="col">Our model</th><th scope="col">Vegas closing spread</th></tr></thead><tbody>'+
+ '<tr><th scope="row">Average margin error<small>Points · lower is better</small></th><td>'+model.mae.toFixed(2)+'</td><td>'+vegas.mae.toFixed(2)+'</td></tr>'+
+ '<tr><th scope="row">Large-miss error (RMSE)<small>Points · lower is better</small></th><td>'+model.rmse.toFixed(2)+'</td><td>'+vegas.rmse.toFixed(2)+'</td></tr>'+
+ '<tr><th scope="row">Correct winner picks</th><td>'+winner(model)+'</td><td>'+winner(vegas)+'</td></tr></tbody></table></div>'+
+ '<p class="performance-note">Both are scored on the same games. This record covers saved forecasts'+(weeks.length?' starting in Week '+weeks[0]:'')+'; it does not cover every game this season.</p>'+
+ '<details><summary>How to read this comparison</summary>'+
+ '<p>We compare saved pregame scoring-margin forecasts with nflverse’s Vegas closing spreads. These are matchup forecasts from the model behind the rankings, including venue and rest adjustments; they are not today’s ratings applied to past games.</p>'+
+ '<p>Average margin error is the distance between the predicted and actual score difference. RMSE gives larger misses more weight. Winner picks exclude tied results and count a pick-em as no correct winner. This measures forecast accuracy, not betting returns.</p>'+
+ '<p>Closing spreads can reflect information arriving after our weekly forecasts were saved. Market lines are not model inputs. The retrospective Week 5 replay is excluded.</p>'+
+ '<p>'+(e.pending?.length||0)+' saved forecasts pending · '+(e.missingClosingLine?.length||0)+' completed games excluded for missing closing spreads.</p></details>'+
+ '<p><a href="#results">Full prediction results and archive →</a></p></section>';
 }
 function weeklyResults(){
  if(!WEEKLY)return '';
@@ -175,7 +208,9 @@ function render(){
  document.querySelectorAll('.power-radar').forEach(chart=>{const box=document.createElement('div');box.className='chart-scroll';chart.before(box);box.append(chart);});
  document.querySelectorAll('.scroll,.chart-scroll,#scatter,#radar').forEach(box=>{box.tabIndex=0;box.setAttribute('role','region');box.setAttribute('aria-label',box.querySelector('svg')?.getAttribute('aria-label')||'Evidence table — scroll horizontally for more');});
  const path=location.pathname;const route=location.hash.slice(1)||({'/power-rankings':'power','/power-rankings/prediction-results':'results','/prediction-results':'results','/team-methodology':'method'}[path])||'teams';
- document.querySelectorAll('nav a').forEach(link=>{const active=link.hash.slice(1)===(route==='results'?'power':route.startsWith('team/')?'teams':route);if(active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
+ const globalHref=route==='power'||route==='results'?'/power-rankings':'/teams';
+ document.querySelectorAll('.site-nav a').forEach(link=>{if(link.getAttribute('href')===globalHref)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
+ document.querySelectorAll('.team-subnav a').forEach(link=>{if(link.hash.slice(1)===(route.startsWith('team/')?'teams':route))link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
  const heading=document.querySelector('#app h1');if(heading)document.title=(report?report.querySelector('.kicker').textContent:heading.textContent)+' · NFL Win Delta';
 }
 </script>

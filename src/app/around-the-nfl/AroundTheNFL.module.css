@@ -76,3 +76,7 @@
   .page nav a{display:inline-flex;align-items:center;min-height:44px}
   .page nav{row-gap:0}
 }
+
+/* The global shell owns the masthead and navigation. */
+.page{width:100%;margin:0 auto;padding:0 32px 26px}
+@media(max-width:760px){.page{margin:0 auto;padding:0 20px 20px}}

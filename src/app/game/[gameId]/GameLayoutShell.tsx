@@ -19,7 +19,6 @@ export function GameLayoutShell({ children }: { children: React.ReactNode }) {
         {!debugMode && (
           <div className={styles.mobileHeader}>
             <Link href="/">← All games</Link>
-            <span>NFL Win Delta</span>
           </div>
         )}
         {children}

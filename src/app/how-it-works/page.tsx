@@ -24,10 +24,6 @@ const pct = (value: number | null) => value === null ? '—' : `${value.toFixed(
 
 export default function HowItWorks() {
   return <div className={styles.page}>
-    <header className={styles.header}>
-      <Link className={styles.brand} href="/">NFL Win Delta</Link>
-      <Link href="/">← All games</Link>
-    </header>
     <article className={styles.article}>
       <div className={styles.intro}>
         <p className={styles.eyebrow}>The numbers behind the game</p>

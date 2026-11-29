@@ -74,8 +74,8 @@ another type scale. Let long headlines wrap; do not ellipsize the story.
 ## Page and component patterns
 
 - **Masthead:** `NFL Win Delta`, ink lettering and a 4px
-  double ink rule below. Show one masthead per visible page composition. On mobile
-  game pages the shell already provides it; the inner report keeps only week metadata.
+  double ink rule below. Show one masthead per visible page composition. The root layout supplies it on all React routes, including loading and error
+  screens; game reports and sidebars keep only local navigation and metadata.
 - **Reading surface:** white, generally up to 1320px wide with 32px desktop and
   about 20px phone gutters. The prose-focused how-it-works page is intentionally
   narrower. Use whitespace and rules rather than shadows or rounded card stacks.
@@ -83,6 +83,13 @@ another type scale. Let long headlines wrap; do not ellipsize the story.
   Game reports lead with the outcome and score, then reasons, factors, and plays.
   Team pages lead with their title and introduction, followed by publication notices
   before the evidence. Do not place a large administrative notice above the title.
+- **Global navigation:** React renders one `SiteHeader` in the root layout. The
+  generated team site uses the same `public/site-header.css` and the four links
+  defined in `public/site-navigation.json`: Games, Teams, Power rankings, Around
+  the NFL. Keep the brand on the left and navigation on the right in one desktop row.
+  Below 800px, put navigation beneath the brand, with wrapping and 44px link targets. Keep the active section visible using
+  `aria-current`. Methodology and prediction results belong in secondary team
+  navigation. Publication tests enforce link parity and active states.
 - **Navigation and actions:** recognizable text links with underlines, red actions,
   visible selected states, and a clear return path. Keep control labels in sentence
   case. Use real links for navigation and buttons for actions.

@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: "20"
       - name: Install deps
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
       - name: Typecheck
         run: npm run typecheck
       - name: Lint
@@ -40,10 +40,7 @@ jobs:
         run: npm test
       - name: Production dependency audit
         run: npm audit --omit=dev --audit-level=low
-      - name: Report development dependency advisories
-        # Keep developer-tool advisories visible while upstream has no patched
-        # braces release. Production dependencies remain a required gate.
-        continue-on-error: true
+      - name: Full dependency audit
         run: npm audit --audit-level=low
       - name: Build
         run: npm run build

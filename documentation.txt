@@ -742,3 +742,13 @@ Play-type leaders are the largest absolute WP changes among non-scoring plays
 with known before/after scores in each listed type, excluding interceptions,
 fumbles, muffs, spikes and kneels. This is a within-week ranking, not historical
 rarity or value above an expected baseline.
+
+The Power rankings page's season-versus-Vegas section reads the same
+WEEKLY.prospective.metrics used by Prediction results. Both forecasts are scored
+on identical completed games with finite nflverse closing spread_line values.
+MAE and RMSE measure home-minus-away scoring-margin error; winner accuracy
+excludes tied outcomes and credits no correct winner to a pick-em forecast.
+Coverage is the saved pregame archive (currently starting Week 6), not all games
+in the season, and excludes the retrospective Week 5 replay. Matchup predictions
+include the model's venue and rest terms. Closing lines can include later
+information; this comparison does not estimate betting returns.

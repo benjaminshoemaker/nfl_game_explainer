@@ -225,8 +225,24 @@ describe('GamePageClient', () => {
       epa: null, penalty: null, scoreChange: null,
     };
     render(<WeekProvider><GamePageClient initialGameData={buildGame({ status: 'final', plays: [uncertain] })} /></WeekProvider>);
-    expect(screen.getByText(/this change may include that update/)).toBeInTheDocument();
+    expect(screen.getByText(/Source data does not support attributing/)).toBeInTheDocument();
+    expect(screen.getByText('Unavailable — source conflict')).toBeInTheDocument();
+    expect(screen.queryByText(/AWY \+18.0 pp/)).not.toBeInTheDocument();
     expect(document.querySelectorAll('[data-play-id="kickoff"]')).toHaveLength(1);
+  });
+
+  it('shows a terminal conflict reason without ranking or displaying its raw swing', () => {
+    const uncertain: CanonicalPlay = {
+      id:'terminal',sourceTeamId:'1',sourceTeam:'AWY',quarter:5,clock:'1:00',type:'Passing Touchdown',text:'Touchdown; conversion fails.',
+      down:3,distance:7,ballBefore:'HOM 39',scoreBefore:{home:23,away:16},scoreAfter:{home:23,away:22},
+      homeWpBefore:.8877,homeWpAfter:0,homeWpDelta:-.8877,wpAttributionUncertain:true,
+      wpUncertaintyReason:'Terminal source win probability contradicts the final score; transition excluded.',
+      epa:null,penalty:null,scoreChange:null,
+    };
+    render(<WeekProvider><GamePageClient initialGameData={buildGame({status:'final',plays:[uncertain]})} /></WeekProvider>);
+    expect(screen.getByText(/Terminal source win probability contradicts/)).toBeInTheDocument();
+    expect(document.querySelectorAll('[data-play-id="terminal"]')).toHaveLength(1);
+    expect(document.querySelector('[data-play-id="terminal"]')!.textContent).not.toContain('88.8');
   });
 
   it('does not offer a competitive view when win probabilities are unavailable', () => {

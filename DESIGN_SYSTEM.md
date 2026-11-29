@@ -187,3 +187,23 @@ footer link, a 44px target, and a short explanation that it opens an email draft
 with page details and available session IDs. Keep it in document flow so it does
 not cover charts or mobile controls. The recipient and context builder live in
 `public/feedback.js`; the standalone template and published HTML load that module.
+
+## Around the NFL evidence cards
+
+Individual swings, five-play stretches and play-type leaders share the
+ProbabilityImpact component in AroundTheNFL.tsx. Keep the same reading order:
+identifying metadata and play headline, before/after score and game situation,
+supporting progression when needed, then the probability impact and evidence link.
+Show an unchanged score once as “Score”; use “Before” and “After” when the score changes. Keep before/after win probabilities in both cases. Use a prominent sans-serif
+percentage-point change with the benefiting team, followed by labeled before/after
+win probabilities. Five-play stretches label the change as net.
+Use the same body headline size and metric size across these cards; the leading
+play alone may retain a larger headline. Keep detailed eligibility and calculation
+rules in expandable notes. Cumulative game movement remains a compact ranked table
+with shared units above the values: it is a total, not a play-level before/after
+change. Preserve partial-data labels and latest-score context.
+On phones, align card headlines and impact blocks to the same left edge; place
+individual-play ranks alongside metadata rather than reserving a full-height
+column. Use 14px evidence and explanation text, consistent section headings, and
+44px minimum targets for controls and disclosures. Check expanded lists and source
+details at 320px as well as the default reading view around 390px.

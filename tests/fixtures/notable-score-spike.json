@@ -1,0 +1,1160 @@
+{
+  "header": {
+    "id": "401873003",
+    "uid": "s:20~l:28~e:401873003",
+    "season": {
+      "year": 2026,
+      "current": true,
+      "type": 2
+    },
+    "timeValid": true,
+    "competitions": [
+      {
+        "id": "401873003",
+        "uid": "s:20~l:28~e:401873003~c:401873003",
+        "date": "2026-10-18T17:00Z",
+        "neutralSite": false,
+        "conferenceCompetition": false,
+        "boxscoreAvailable": true,
+        "commentaryAvailable": false,
+        "liveAvailable": false,
+        "onWatchESPN": false,
+        "recent": false,
+        "wallclockAvailable": true,
+        "boxscoreSource": "full",
+        "playByPlaySource": "full",
+        "competitors": [
+          {
+            "id": "11",
+            "uid": "s:20~l:28~t:11",
+            "order": 0,
+            "homeAway": "home",
+            "winner": false,
+            "team": {
+              "id": "11",
+              "guid": "582d14eb-da61-e505-cc40-d972a1b60ed1",
+              "uid": "s:20~l:28~t:11",
+              "location": "Indianapolis",
+              "name": "Colts",
+              "nickname": "Colts",
+              "abbreviation": "IND",
+              "displayName": "Indianapolis Colts",
+              "color": "003b75",
+              "alternateColor": "ffffff",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2024-06-25T18:50Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ind.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-06-25T18:50Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2024-06-25T18:50Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ind.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2024-06-25T18:50Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/grayscale.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "grayscale"
+                  ],
+                  "lastUpdated": "2026-03-31T12:52Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-02-13T03:12Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/582d14eb-da61-e505-cc40-d972a1b60ed1/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                }
+              ],
+              "links": [
+                {
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts",
+                  "text": "Clubhouse"
+                }
+              ]
+            },
+            "score": "20",
+            "linescores": [
+              {
+                "displayValue": "0"
+              },
+              {
+                "displayValue": "13"
+              },
+              {
+                "displayValue": "0"
+              },
+              {
+                "displayValue": "7"
+              }
+            ],
+            "record": [
+              {
+                "type": "total",
+                "summary": "2-4",
+                "displayValue": "2-4"
+              },
+              {
+                "type": "home",
+                "summary": "1-2",
+                "displayValue": "1-2"
+              }
+            ],
+            "possession": false
+          },
+          {
+            "id": "10",
+            "uid": "s:20~l:28~t:10",
+            "order": 1,
+            "homeAway": "away",
+            "winner": true,
+            "team": {
+              "id": "10",
+              "guid": "0a0aea59-9a5e-01b3-57a3-0151cf4bf393",
+              "uid": "s:20~l:28~t:10",
+              "location": "Tennessee",
+              "name": "Titans",
+              "nickname": "Titans",
+              "abbreviation": "TEN",
+              "displayName": "Tennessee Titans",
+              "color": "4495d2",
+              "alternateColor": "001532",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2026-03-20T19:56Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ten.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2026-03-20T19:56Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard"
+                  ],
+                  "lastUpdated": "2026-03-20T19:56Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ten.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "scoreboard",
+                    "dark"
+                  ],
+                  "lastUpdated": "2026-03-20T19:56Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/grayscale.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "grayscale"
+                  ],
+                  "lastUpdated": "2026-03-31T12:53Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/primary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/primary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/primary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/primary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/primary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/primary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "primary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/secondary_logo_on_white_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_white_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/secondary_logo_on_black_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_black_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/secondary_logo_on_primary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_primary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/secondary_logo_on_secondary_color.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_on_secondary_color"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/secondary_logo_black.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_black"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/guid/0a0aea59-9a5e-01b3-57a3-0151cf4bf393/logos/secondary_logo_white.png",
+                  "width": 4096,
+                  "height": 4096,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "secondary_logo_white"
+                  ],
+                  "lastUpdated": "2026-07-22T20:30Z"
+                }
+              ],
+              "links": [
+                {
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans",
+                  "text": "Clubhouse"
+                }
+              ]
+            },
+            "score": "26",
+            "linescores": [
+              {
+                "displayValue": "0"
+              },
+              {
+                "displayValue": "0"
+              },
+              {
+                "displayValue": "6"
+              },
+              {
+                "displayValue": "20"
+              }
+            ],
+            "record": [
+              {
+                "type": "total",
+                "summary": "1-5",
+                "displayValue": "1-5"
+              },
+              {
+                "type": "road",
+                "summary": "1-2",
+                "displayValue": "1-2"
+              }
+            ],
+            "possession": false
+          }
+        ],
+        "status": {
+          "type": {
+            "id": "3",
+            "name": "STATUS_FINAL",
+            "state": "post",
+            "completed": true,
+            "description": "Final",
+            "detail": "Final",
+            "shortDetail": "Final"
+          },
+          "isTBDFlex": false
+        },
+        "broadcasts": [
+          {
+            "type": {
+              "id": "1",
+              "shortName": "TV"
+            },
+            "market": {
+              "id": "1",
+              "type": "National"
+            },
+            "media": {
+              "shortName": "Fox"
+            },
+            "lang": "en",
+            "region": "us",
+            "isNational": true
+          }
+        ],
+        "boxscoreMinutes": true
+      }
+    ],
+    "links": [
+      {
+        "rel": [
+          "summary",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nfl/game/_/gameId/401873003/titans-colts",
+        "text": "Gamecast",
+        "shortText": "Summary",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "recap",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nfl/recap?gameId=401873003",
+        "text": "Recap",
+        "shortText": "Recap",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "boxscore",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873003",
+        "text": "Box Score",
+        "shortText": "Box Score",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "pbp",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873003",
+        "text": "Play-by-Play",
+        "shortText": "Play-by-Play",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "teamstats",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/nfl/matchup?gameId=401873003",
+        "text": "Team Stats",
+        "shortText": "Team Stats",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "week": 6,
+    "league": {
+      "id": "28",
+      "uid": "s:20~l:28",
+      "name": "National Football League",
+      "abbreviation": "NFL",
+      "shortName": "NFL",
+      "slug": "nfl",
+      "isTournament": false,
+      "links": [
+        {
+          "rel": [
+            "index",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/",
+          "text": "Index"
+        },
+        {
+          "rel": [
+            "index",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28",
+          "text": "Index"
+        },
+        {
+          "rel": [
+            "schedule",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/schedule",
+          "text": "Schedule"
+        },
+        {
+          "rel": [
+            "schedule",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
+          "text": "Schedule"
+        },
+        {
+          "rel": [
+            "standings",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/standings",
+          "text": "Standings"
+        },
+        {
+          "rel": [
+            "standings",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=standings",
+          "text": "Standings"
+        },
+        {
+          "rel": [
+            "rankings",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/powerrankings",
+          "text": "Power Rankings"
+        },
+        {
+          "rel": [
+            "scores",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/scoreboard",
+          "text": "Scores"
+        },
+        {
+          "rel": [
+            "scores",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=scores",
+          "text": "Scores"
+        },
+        {
+          "rel": [
+            "stats",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/stats",
+          "text": "Stats"
+        },
+        {
+          "rel": [
+            "stats",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=stats",
+          "text": "Stats"
+        },
+        {
+          "rel": [
+            "teams",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/teams",
+          "text": "Teams"
+        },
+        {
+          "rel": [
+            "athletes",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/players",
+          "text": "Players"
+        },
+        {
+          "rel": [
+            "injuries",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/injuries",
+          "text": "Injuries"
+        },
+        {
+          "rel": [
+            "odds",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/odds",
+          "text": "Odds"
+        },
+        {
+          "rel": [
+            "odds",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=odds",
+          "text": "Odds"
+        },
+        {
+          "rel": [
+            "playoff-bracket",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/nfl/playoff-bracket",
+          "text": "Bracket"
+        },
+        {
+          "rel": [
+            "playoff-bracket",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28&section=bracket",
+          "text": "Bracket"
+        },
+        {
+          "rel": [
+            "freeagency",
+            "desktop",
+            "league"
+          ],
+          "href": "https://insider.espn.com/nfl/freeagency/",
+          "text": "Freeagency"
+        }
+      ],
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png",
+          "rel": [
+            "full",
+            "default"
+          ]
+        },
+        {
+          "href": "https://a.espncdn.com/i/teamlogos/leagues/500-dark/nfl.png",
+          "rel": [
+            "full",
+            "dark"
+          ]
+        }
+      ]
+    }
+  },
+  "drives": {
+    "previous": [
+      {
+        "team": {
+          "id": "11"
+        },
+        "plays": [
+          {
+            "id": "4018730032871",
+            "sequenceNumber": "287100",
+            "type": {
+              "id": "5",
+              "text": "Rush",
+              "abbreviation": "RUSH"
+            },
+            "text": "(Shotgun) J.Taylor up the middle to IND 31 for -5 yards (A.Hill).",
+            "awayScore": 6,
+            "homeScore": 13,
+            "period": {
+              "number": 3
+            },
+            "clock": {
+              "displayValue": "1:55"
+            },
+            "scoringPlay": false,
+            "priority": false,
+            "modified": "2026-10-21T21:36Z",
+            "wallclock": "2026-10-18T19:12:12Z",
+            "teamParticipants": [
+              {
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/11?lang=en&region=us"
+                },
+                "id": "11",
+                "statistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032871/teams/11/statistics/1?lang=en&region=us"
+                },
+                "playStatistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032871/teams/11/statistics/0?lang=en&region=us"
+                },
+                "order": 1,
+                "type": "offense"
+              },
+              {
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/10?lang=en&region=us"
+                },
+                "id": "10",
+                "statistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032871/teams/10/statistics/1?lang=en&region=us"
+                },
+                "playStatistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032871/teams/10/statistics/0?lang=en&region=us"
+                },
+                "order": 2,
+                "type": "defense"
+              }
+            ],
+            "isPenalty": false,
+            "statYardage": -5,
+            "start": {
+              "down": 1,
+              "distance": 10,
+              "yardLine": 36,
+              "yardsToEndzone": 64,
+              "downDistanceText": "1st & 10 at IND 36",
+              "shortDownDistanceText": "1st & 10",
+              "possessionText": "IND 36",
+              "team": {
+                "id": "11"
+              }
+            },
+            "end": {
+              "down": 2,
+              "distance": 15,
+              "yardLine": 31,
+              "yardsToEndzone": 69,
+              "downDistanceText": "2nd & 15 at IND 31",
+              "shortDownDistanceText": "2nd & 15",
+              "possessionText": "IND 31",
+              "team": {
+                "id": "11"
+              }
+            },
+            "isTurnover": false
+          },
+          {
+            "id": "4018730032893",
+            "sequenceNumber": "289300",
+            "type": {
+              "id": "24",
+              "text": "Pass Reception",
+              "abbreviation": "REC"
+            },
+            "text": "(Shotgun) D.Jones pass short middle to J.Downs to IND 36 for 5 yards (T.Adams).",
+            "awayScore": 20,
+            "homeScore": 13,
+            "period": {
+              "number": 3
+            },
+            "clock": {
+              "displayValue": "1:21"
+            },
+            "scoringPlay": false,
+            "priority": false,
+            "modified": "2026-10-21T21:36Z",
+            "wallclock": "2026-10-18T19:12:46Z",
+            "teamParticipants": [
+              {
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/11?lang=en&region=us"
+                },
+                "id": "11",
+                "statistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032893/teams/11/statistics/1?lang=en&region=us"
+                },
+                "playStatistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032893/teams/11/statistics/0?lang=en&region=us"
+                },
+                "order": 1,
+                "type": "offense"
+              },
+              {
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/10?lang=en&region=us"
+                },
+                "id": "10",
+                "statistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032893/teams/10/statistics/1?lang=en&region=us"
+                },
+                "playStatistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032893/teams/10/statistics/0?lang=en&region=us"
+                },
+                "order": 2,
+                "type": "defense"
+              }
+            ],
+            "isPenalty": false,
+            "statYardage": 5,
+            "start": {
+              "down": 2,
+              "distance": 15,
+              "yardLine": 31,
+              "yardsToEndzone": 69,
+              "downDistanceText": "2nd & 15 at IND 31",
+              "shortDownDistanceText": "2nd & 15",
+              "possessionText": "IND 31",
+              "team": {
+                "id": "11"
+              }
+            },
+            "end": {
+              "down": 3,
+              "distance": 10,
+              "yardLine": 36,
+              "yardsToEndzone": 64,
+              "downDistanceText": "3rd & 10 at IND 36",
+              "shortDownDistanceText": "3rd & 10",
+              "possessionText": "IND 36",
+              "team": {
+                "id": "11"
+              }
+            },
+            "yardsAfterCatch": 0,
+            "isTurnover": false
+          },
+          {
+            "id": "4018730032918",
+            "sequenceNumber": "291800",
+            "type": {
+              "id": "7",
+              "text": "Sack"
+            },
+            "text": "(Shotgun) D.Jones sacked at IND 29 for -7 yards (J.Simmons).",
+            "awayScore": 6,
+            "homeScore": 13,
+            "period": {
+              "number": 3
+            },
+            "clock": {
+              "displayValue": "0:40"
+            },
+            "scoringPlay": false,
+            "priority": false,
+            "modified": "2026-10-21T21:36Z",
+            "wallclock": "2026-10-18T19:13:28Z",
+            "teamParticipants": [
+              {
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/11?lang=en&region=us"
+                },
+                "id": "11",
+                "statistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032918/teams/11/statistics/1?lang=en&region=us"
+                },
+                "playStatistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032918/teams/11/statistics/0?lang=en&region=us"
+                },
+                "order": 1,
+                "type": "offense"
+              },
+              {
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/10?lang=en&region=us"
+                },
+                "id": "10",
+                "statistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032918/teams/10/statistics/1?lang=en&region=us"
+                },
+                "playStatistics": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/events/401873003/competitions/401873003/plays/4018730032918/teams/10/statistics/0?lang=en&region=us"
+                },
+                "order": 2,
+                "type": "defense"
+              }
+            ],
+            "isPenalty": false,
+            "statYardage": -7,
+            "start": {
+              "down": 3,
+              "distance": 10,
+              "yardLine": 36,
+              "yardsToEndzone": 64,
+              "downDistanceText": "3rd & 10 at IND 36",
+              "shortDownDistanceText": "3rd & 10",
+              "possessionText": "IND 36",
+              "team": {
+                "id": "11"
+              }
+            },
+            "end": {
+              "down": 4,
+              "distance": 17,
+              "yardLine": 29,
+              "yardsToEndzone": 71,
+              "downDistanceText": "4th & 17 at IND 29",
+              "shortDownDistanceText": "4th & 17",
+              "possessionText": "IND 29",
+              "team": {
+                "id": "11"
+              }
+            },
+            "isTurnover": false
+          },
+          {
+            "id": "4018730032938",
+            "sequenceNumber": "293800",
+            "type": {
+              "id": "2",
+              "text": "End Period",
+              "abbreviation": "EP"
+            },
+            "text": "END QUARTER 3",
+            "awayScore": 6,
+            "homeScore": 13,
+            "period": {
+              "number": 3
+            },
+            "clock": {
+              "displayValue": "0:00"
+            },
+            "scoringPlay": false,
+            "priority": false,
+            "modified": "2026-10-21T21:36Z",
+            "wallclock": "2026-10-18T19:13:28Z",
+            "teamParticipants": [
+              {
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/11?lang=en&region=us"
+                },
+                "id": "11",
+                "order": 1,
+                "type": "offense"
+              },
+              {
+                "team": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/football/leagues/nfl/seasons/2026/teams/10?lang=en&region=us"
+                },
+                "id": "10",
+                "order": 2,
+                "type": "defense"
+              }
+            ],
+            "isPenalty": false,
+            "statYardage": 0,
+            "start": {
+              "down": 4,
+              "distance": 17,
+              "yardLine": 29,
+              "yardsToEndzone": 71,
+              "team": {
+                "id": "11"
+              }
+            },
+            "end": {
+              "down": 4,
+              "distance": 17,
+              "yardLine": 29,
+              "yardsToEndzone": 71,
+              "downDistanceText": "4th & 17 at IND 29",
+              "shortDownDistanceText": "4th & 17",
+              "possessionText": "IND 29",
+              "team": {
+                "id": "11"
+              }
+            },
+            "isTurnover": false
+          }
+        ]
+      }
+    ]
+  },
+  "winprobability": [
+    {
+      "homeWinPercentage": 0.8499,
+      "tiePercentage": 0.0,
+      "playId": "4018730032871"
+    },
+    {
+      "homeWinPercentage": 0.3049,
+      "tiePercentage": 0.0,
+      "playId": "4018730032893"
+    },
+    {
+      "homeWinPercentage": 0.8324,
+      "tiePercentage": 0.0,
+      "playId": "4018730032918"
+    },
+    {
+      "homeWinPercentage": 0.8343,
+      "tiePercentage": 0.0,
+      "playId": "4018730032938"
+    }
+  ]
+}

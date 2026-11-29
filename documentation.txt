@@ -651,3 +651,94 @@ that raw net difference times influence percentage is not the model formula.
 Model edge and influence bars share the same height and vertical position on
 both desktop and mobile. Venue/designation and rest adjustments remain separate
 in the bridge from team rating difference to the actual game projection.
+
+AROUND THE NFL WEEKLY RANKINGS
+----------------------------
+Single plays rank by absolute adjacent home-WP change, displaying the benefiting
+team and percentage points. Use ESPN summary winprobability records and the
+canonical play-feed parser. Only an opening record preceding the actual play
+feed supplies the initial WP baseline; never invent a 50% opening value.
+Exclude timeouts, period/end markers, warnings, coin toss, nullified plays,
+missing pairs and attribution-uncertain rows. Non-nullified penalties remain
+eligible. Source changes do not isolate individual player or penalty credit.
+
+Sequences are exactly five consecutive eligible rows, ranked by absolute net
+endpoint change and greedily selected without overlap. Missing or uncertain
+pairs and the regulation-to-overtime boundary break the candidate sequence. Reject a window if its summed eligible
+changes differ from the endpoint by more than 0.01 pp. Show ranked windows 1, 3 and 5 first when available; expand to see up to ten. These are fixed-length windows, not drives.
+
+Cumulative game movement sums absolute eligible changes once, from the home
+perspective; it can exceed 100 percentage points. Latest/final totals include
+overtime. Quarter checkpoints include available rows through that quarter;
+regulation stops at Q4. Checkpoints use the latest source snapshot, not archived
+wall-clock observations. Longer games can accumulate more movement. Missing or
+uncertain pairs produce partial totals. Pregame/unavailable totals stay unknown,
+not zero. Stale cached totals are labeled and excluded from play rankings.
+
+Within-type leaders use fixed ESPN types Rush, Pass Reception, Pass Incompletion,
+Sack, Punt and Kickoff. Exclude scoring rows, unknown pre/post scores, and
+replay-resolved descriptions mentioning interceptions, fumbles, muffs, spikes
+or kneels. Rush additionally requires the shared offense classifier to identify
+a run, excluding scrambles. These restricted within-week cohorts are not all
+plays of each type and do not establish historical rarity. Penalties can remain;
+kickoff WP can include delayed source updates.
+
+A complete ranking requires usable adjacent WP for all eligible rows of every
+started game and agreement between scoreboard/game identity, season/week, score,
+state and (where present) period/clock. Otherwise label it as available-play
+rankings. A successful HTTP fetch alone does not prove that the source advanced.
+Record per-game fetch and last-play timestamps separately. Refreshes recompute
+from full snapshots so revised plays replace earlier values. Completed feeds
+are periodically rechecked rather than assumed immutable.
+
+Weekly source-quality check: when an isolated non-scoring score change (or a
+single-row increase above eight points) is immediately restored to the prior
+score, flag that row and the restoring row as WP-attribution-uncertain. Preserve
+source WP values without interpolation; omit both transitions from weekly play
+rankings, sequence candidates, and cumulative movement. Restore the canonical
+score context and expose a partial-total warning. Large WP changes alone are
+not grounds for exclusion.
+
+Dynamic summaries use final-ruling text plus source possession, down and field
+position. Identify the action after eligible-player notices. Retain touchdowns,
+return outcomes, recoveries, conversions, enforced/declined penalties and clock
+runoffs. Sequence prose represents all five eligible plays chronologically,
+grouping consecutive same-player passes/runs where possible; its headline uses
+scoring/possession milestones or the start and end field positions. Never infer
+possession from which team gained WP. A fourth-down change of possession requires
+both source down and the following play's different possession team. Summaries
+are factual templates, not generated analysis or a guarantee of source accuracy.
+
+Player display names are matched against the same game's box-score athletes and
+leaders. Only unambiguous abbreviated-name matches expand to full display names;
+missing/ambiguous matches retain initials. Score and situation labels use the
+canonical pre/post score, source down/distance and field position. A probability
+change is measured in percentage points (10% to 30% is +20 points), not relative
+percentage growth. Before/after probabilities use the benefiting team's view.
+
+Completed-game terminal check: if the final eligible play's home WP is below 1%
+while the final score says the home team won (or above 99% while it lost), exclude
+that transition and mark the total partial. Do not overwrite the source estimate
+or assume the score and WP can be reconciled. This is a narrow final-result check,
+not a general validation of every intermediate estimate.
+
+Canonical WP ordering and validation (shared by weekly and game-report views):
+Deduplicate source play IDs, retain each play's drive-team metadata, then sort
+all rows by numeric ESPN sequenceNumber before computing adjacent scores and WP.
+Administrative rows participate in adjacency but are excluded from rankings.
+When any sequence number is missing/invalid, retain source order instead of
+inventing keys or moving unknown rows to the end. Both transient-score and
+terminal-final-score checks run in build_play_feed. Uncertain raw probabilities
+remain in the API for inspection, with the same reason in every consumer. The
+weekly ranker excludes them; game reports exclude them from impact rankings and
+beneficiary filters, sort them after usable WP changes, and show an unavailable
+source-conflict label instead of an apparently valid numeric swing.
+
+Weekly five-play stretches exclude any window containing one of the week's top
+ten individual WP swings. Remaining windows are ranked by absolute net WP change;
+up to ten are selected greedily without overlap. Filtering never stitches plays
+across an excluded play. The initial view shows the top three in rank order.
+Play-type leaders are the largest absolute WP changes among non-scoring plays
+with known before/after scores in each listed type, excluding interceptions,
+fumbles, muffs, spikes and kneels. This is a within-week ranking, not historical
+rarity or value above an expected baseline.

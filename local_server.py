@@ -12,7 +12,7 @@ except Exception:
     # Optional dependency for local development only.
     pass
 
-from http.server import HTTPServer, BaseHTTPRequestHandler
+from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 import json
 import sys
 import os
@@ -25,6 +25,7 @@ from api.lib.game_analysis import analyze_game
 from api.lib.ai_summary import generate_ai_summary, get_cached_summary
 from api.lib.pregame import attach_preview
 from api.scoreboard import fetch_scoreboard, build_response
+from api.notable_plays import get_snapshot, parse_selection
 
 def _parse_scoreboard_params(query):
     week = query.get('week', [None])[0]
@@ -69,6 +70,15 @@ class LocalAPIHandler(BaseHTTPRequestHandler):
         # Health check
         if path == '/api/health':
             self._send_json({"status": "ok", "server": "local"})
+            return
+
+        if path == '/api/notable_plays':
+            try:
+                self._send_json(get_snapshot(parse_selection(query)))
+            except ValueError as error:
+                self._send_json({"error": str(error)}, 400)
+            except Exception:
+                self._send_json({"error": "Could not load the weekly play data. Please retry."}, 503)
             return
 
         # Scoreboard
@@ -138,7 +148,7 @@ class LocalAPIHandler(BaseHTTPRequestHandler):
         self._send_json({"error": "Not found"}, 404)
 
 def run(port=8000):
-    server = HTTPServer(('localhost', port), LocalAPIHandler)
+    server = ThreadingHTTPServer(('localhost', port), LocalAPIHandler)
     print(f"Local API server running at http://localhost:{port}")
     print("Available endpoints:")
     print("  GET /api/health")

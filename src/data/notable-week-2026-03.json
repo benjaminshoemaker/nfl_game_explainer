@@ -1,0 +1,2930 @@
+{
+  "season": 2026,
+  "week": 3,
+  "plays": 2351,
+  "games": [
+    {
+      "game": "401872960",
+      "match": "BAL at DAL",
+      "score": "BAL 34 \u2013 DAL 31",
+      "movement": 605.9300000000002,
+      "n": 153,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 84.84000000000006,
+        "2": 145.36000000000007,
+        "3": 271.89000000000004,
+        "4": 605.9300000000002
+      },
+      "mean": 3.960326797385622
+    },
+    {
+      "game": "401872949",
+      "match": "CAR at CLE",
+      "score": "CAR 18 \u2013 CLE 21",
+      "movement": 595.23,
+      "n": 162,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 53.199999999999996,
+        "2": 190.17000000000002,
+        "3": 312.28999999999996,
+        "4": 595.23
+      },
+      "mean": 3.6742592592592596
+    },
+    {
+      "game": "401872962",
+      "match": "LAR at DEN",
+      "score": "LAR 26 \u2013 DEN 30",
+      "movement": 551.6099999999999,
+      "n": 167,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 69.45,
+        "2": 114.44000000000001,
+        "3": 182.32999999999998,
+        "4": 551.6099999999999
+      },
+      "mean": 3.3030538922155683
+    },
+    {
+      "game": "401872950",
+      "match": "CIN at PIT",
+      "score": "CIN 27 \u2013 PIT 30",
+      "movement": 519.05,
+      "n": 135,
+      "missing": [],
+      "uncertain": [
+        "4018729502018"
+      ],
+      "checkpoints": {
+        "1": 91.73000000000002,
+        "2": 177.39000000000001,
+        "3": 278.96,
+        "4": 519.05
+      },
+      "mean": 3.8448148148148147
+    },
+    {
+      "game": "401872955",
+      "match": "SEA at WSH",
+      "score": "SEA 31 \u2013 WSH 33",
+      "movement": 514.01,
+      "n": 155,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 73.49999999999999,
+        "2": 196.79999999999995,
+        "3": 304.26,
+        "4": 514.01
+      },
+      "mean": 3.316193548387097
+    },
+    {
+      "game": "401872951",
+      "match": "HOU at IND",
+      "score": "HOU 17 \u2013 IND 19",
+      "movement": 452.1400000000002,
+      "n": 143,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 92.90000000000005,
+        "2": 171.1800000000001,
+        "3": 249.43000000000015,
+        "4": 452.1400000000002
+      },
+      "mean": 3.1618181818181834
+    },
+    {
+      "game": "401872961",
+      "match": "LV at NO",
+      "score": "LV 35 \u2013 NO 27",
+      "movement": 422.2000000000001,
+      "n": 156,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 63.43000000000006,
+        "2": 158.26000000000005,
+        "3": 263.3200000000001,
+        "4": 422.2000000000001
+      },
+      "mean": 2.706410256410257
+    },
+    {
+      "game": "401872956",
+      "match": "TEN at NYG",
+      "score": "TEN 7 \u2013 NYG 12",
+      "movement": 400.1599999999999,
+      "n": 137,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 64.77999999999996,
+        "2": 135.52999999999994,
+        "3": 183.78999999999994,
+        "4": 400.1599999999999
+      },
+      "mean": 2.9208759124087584
+    },
+    {
+      "game": "401872959",
+      "match": "MIN at TB",
+      "score": "MIN 23 \u2013 TB 16",
+      "movement": 388.7,
+      "n": 153,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 72.4,
+        "2": 150.89000000000001,
+        "3": 225.32,
+        "4": 388.7
+      },
+      "mean": 2.5405228758169933
+    },
+    {
+      "game": "401872953",
+      "match": "LAC at BUF",
+      "score": "LAC 16 \u2013 BUF 24",
+      "movement": 381.71000000000015,
+      "n": 144,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 78.55000000000003,
+        "2": 189.63000000000008,
+        "3": 261.7500000000001,
+        "4": 381.71000000000015
+      },
+      "mean": 2.65076388888889
+    },
+    {
+      "game": "401872954",
+      "match": "NYJ at DET",
+      "score": "NYJ 24 \u2013 DET 31",
+      "movement": 314.15000000000003,
+      "n": 143,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 43.50000000000003,
+        "2": 131.35000000000005,
+        "3": 172.36000000000004,
+        "4": 314.15000000000003
+      },
+      "mean": 2.196853146853147
+    },
+    {
+      "game": "401872963",
+      "match": "PHI at CHI",
+      "score": "PHI 7 \u2013 CHI 27",
+      "movement": 267.56,
+      "n": 131,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 71.12000000000003,
+        "2": 172.64000000000001,
+        "3": 259.86,
+        "4": 267.56
+      },
+      "mean": 2.042442748091603
+    },
+    {
+      "game": "401872948",
+      "match": "ATL at GB",
+      "score": "ATL 35 \u2013 GB 14",
+      "movement": 251.09000000000003,
+      "n": 149,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 65.88000000000001,
+        "2": 160.53000000000003,
+        "3": 232.57000000000002,
+        "4": 251.09000000000003
+      },
+      "mean": 1.6851677852348996
+    },
+    {
+      "game": "401872957",
+      "match": "NE at JAX",
+      "score": "NE 6 \u2013 JAX 35",
+      "movement": 205.14999999999995,
+      "n": 138,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 62.60000000000002,
+        "2": 151.60999999999999,
+        "3": 203.86999999999995,
+        "4": 205.14999999999995
+      },
+      "mean": 1.4865942028985504
+    },
+    {
+      "game": "401872952",
+      "match": "KC at MIA",
+      "score": "KC 24 \u2013 MIA 10",
+      "movement": 149.05999999999997,
+      "n": 130,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 29.499999999999996,
+        "2": 63.5,
+        "3": 112.71999999999998,
+        "4": 149.05999999999997
+      },
+      "mean": 1.1466153846153844
+    },
+    {
+      "game": "401872958",
+      "match": "ARI at SF",
+      "score": "ARI 30 \u2013 SF 36",
+      "movement": 130.04000000000002,
+      "n": 155,
+      "missing": [],
+      "uncertain": [],
+      "checkpoints": {
+        "1": 23.030000000000005,
+        "2": 41.74000000000001,
+        "3": 58.29000000000002,
+        "4": 130.04000000000002
+      },
+      "mean": 0.838967741935484
+    }
+  ],
+  "leaders": [
+    {
+      "id": "4018729564070",
+      "game": "401872956",
+      "match": "TEN at NYG",
+      "time": "Q4 0:24",
+      "type": "Pass Interception Return",
+      "text": "(Shotgun) C.Ward pass short left intended for E.Ayomanor INTERCEPTED by J.Holland at NYG -4. Touchback.PENALTY on NYG-A.Carter, Unsportsmanlike Conduct, 10 yards, enforced at NYG 20.",
+      "delta": 68.07,
+      "swing": 68.07,
+      "benefit": "NYG",
+      "before": 31.830000000000002,
+      "after": 99.9,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 12,
+        "away": 7
+      },
+      "scoreAfter": {
+        "home": 12,
+        "away": 7
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) C.Ward pass short left intended for E.Ayomanor INTERCEPTED by J.Holland at NYG -4. Touchback.PENALTY on NYG-A.Carter, Unsportsmanlike Conduct, 10 yards, enforced at NYG 20.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872956.json",
+      "wallclock": "2026-09-27T19:59:45Z",
+      "rank": 1
+    },
+    {
+      "id": "4018729624110",
+      "game": "401872962",
+      "match": "LAR at DEN",
+      "time": "Q4 4:49",
+      "type": "Interception Return Touchdown",
+      "text": "(Shotgun) M.Stafford pass short left intended for K.Williams INTERCEPTED by T.Hufanga at DEN 34. T.Hufanga for 66 yards, TOUCHDOWN. W.Lutz extra point is GOOD, Center-M.Fraboni, Holder-J.Crawshaw.",
+      "delta": 50.38,
+      "swing": 50.38,
+      "benefit": "DEN",
+      "before": 20.48,
+      "after": 70.86,
+      "scoring": true,
+      "scoreBefore": {
+        "home": 16,
+        "away": 19
+      },
+      "scoreAfter": {
+        "home": 23,
+        "away": 19
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) M.Stafford pass short left intended for K.Williams INTERCEPTED by T.Hufanga at DEN 34. T.Hufanga for 66 yards, TOUCHDOWN. W.Lutz extra point is GOOD, Center-M.Fraboni, Holder-J.Crawshaw.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872962.json",
+      "wallclock": "2026-09-28T03:16:11Z",
+      "rank": 2
+    },
+    {
+      "id": "4018729604594",
+      "game": "401872960",
+      "match": "BAL at DAL",
+      "time": "Q4 0:00",
+      "type": "Field Goal Good",
+      "text": "T.Loop 56 yard field goal is GOOD, Center-N.Moore, Holder-R.Eckley.",
+      "delta": -48.61,
+      "swing": 48.61,
+      "benefit": "BAL",
+      "before": 48.61,
+      "after": 0.0,
+      "scoring": true,
+      "scoreBefore": {
+        "home": 31,
+        "away": 31
+      },
+      "scoreAfter": {
+        "home": 31,
+        "away": 34
+      },
+      "quarter": 4,
+      "cleanText": "T.Loop 56 yard field goal is GOOD, Center-N.Moore, Holder-R.Eckley.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872960.json",
+      "wallclock": "2026-09-27T23:44:26Z",
+      "rank": 3
+    },
+    {
+      "id": "4018729503908",
+      "game": "401872950",
+      "match": "CIN at PIT",
+      "time": "Q4 0:53",
+      "type": "Sack Opp Fumble Recovery",
+      "text": "(Shotgun) J.Burrow sacked at PIT 46 for -8 yards (D.Harmon). FUMBLES (D.Harmon) [D.Harmon], RECOVERED by PIT-S.Joseph at CIN 49.",
+      "delta": 37.07,
+      "swing": 37.07,
+      "benefit": "PIT",
+      "before": 62.83,
+      "after": 99.9,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 30,
+        "away": 27
+      },
+      "scoreAfter": {
+        "home": 30,
+        "away": 27
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) J.Burrow sacked at PIT 46 for -8 yards (D.Harmon). FUMBLES (D.Harmon) [D.Harmon], RECOVERED by PIT-S.Joseph at CIN 49.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872950.json",
+      "wallclock": "2026-09-27T20:08:16Z",
+      "rank": 4
+    },
+    {
+      "id": "4018729494259",
+      "game": "401872949",
+      "match": "CAR at CLE",
+      "time": "Q4 1:48",
+      "type": "Passing Touchdown",
+      "text": "(Shotgun) D.Watson pass short left to H.Fannin for 14 yards, TOUCHDOWN. CAR-Ja.Horn was injured during the play. TWO-POINT CONVERSION ATTEMPT. D.Watson pass to D.Boston is complete. ATTEMPT SUCCEEDS.",
+      "delta": 36.17000000000001,
+      "swing": 36.17000000000001,
+      "benefit": "CLE",
+      "before": 29.709999999999997,
+      "after": 65.88000000000001,
+      "scoring": true,
+      "scoreBefore": {
+        "home": 13,
+        "away": 18
+      },
+      "scoreAfter": {
+        "home": 21,
+        "away": 18
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) D.Watson pass short left to H.Fannin for 14 yards, TOUCHDOWN. CAR-Ja.Horn was injured during the play. TWO-POINT CONVERSION ATTEMPT. D.Watson pass to D.Boston is complete. ATTEMPT SUCCEEDS.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872949.json",
+      "wallclock": "2026-09-27T20:08:21Z",
+      "rank": 5
+    },
+    {
+      "id": "4018729554262",
+      "game": "401872955",
+      "match": "SEA at WSH",
+      "time": "Q4 3:57",
+      "type": "Interception Return Touchdown",
+      "text": "S.Darnold pass short middle intended for A.Barner INTERCEPTED by K.Medrano at 50. K.Medrano for 50 yards, TOUCHDOWN.PENALTY on WAS, Unsportsmanlike Conduct, 15 yards, enforced between downs. D.Stevens extra point is No Good, Wide Left, Center-T.Ott, Holder-T.Way.",
+      "delta": 34.099999999999994,
+      "swing": 34.099999999999994,
+      "benefit": "WSH",
+      "before": 63.09,
+      "after": 97.19,
+      "scoring": true,
+      "scoreBefore": {
+        "home": 27,
+        "away": 24
+      },
+      "scoreAfter": {
+        "home": 33,
+        "away": 24
+      },
+      "quarter": 4,
+      "cleanText": "S.Darnold pass short middle intended for A.Barner INTERCEPTED by K.Medrano at 50. K.Medrano for 50 yards, TOUCHDOWN.PENALTY on WAS, Unsportsmanlike Conduct, 15 yards, enforced between downs. D.Stevens extra point is No Good, Wide Left, Center-T.Ott, Holder-T.Way.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872955.json",
+      "wallclock": "2026-09-27T20:08:43Z",
+      "rank": 6
+    },
+    {
+      "id": "4018729513947",
+      "game": "401872951",
+      "match": "HOU at IND",
+      "time": "Q4 0:16",
+      "type": "Field Goal Good",
+      "text": "S.Shrader 53 yard field goal is GOOD, Center-L.Rhodes, Holder-R.Sanchez.",
+      "delta": 32.550000000000004,
+      "swing": 32.550000000000004,
+      "benefit": "IND",
+      "before": 67.25999999999999,
+      "after": 99.81,
+      "scoring": true,
+      "scoreBefore": {
+        "home": 0,
+        "away": 0
+      },
+      "scoreAfter": {
+        "home": 19,
+        "away": 17
+      },
+      "quarter": 4,
+      "cleanText": "S.Shrader 53 yard field goal is GOOD, Center-L.Rhodes, Holder-R.Sanchez.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872951.json",
+      "wallclock": "2026-09-27T20:03:46Z",
+      "rank": 7
+    },
+    {
+      "id": "4018729624246",
+      "game": "401872962",
+      "match": "LAR at DEN",
+      "time": "Q4 3:38",
+      "type": "Passing Touchdown",
+      "text": "(No Huddle, Shotgun) M.Stafford pass deep right to K.Mumpfield for 48 yards, TOUCHDOWN. H.Mevis extra point is GOOD, Center-J.Cardona, Holder-E.Evans.",
+      "delta": -32.160000000000004,
+      "swing": 32.160000000000004,
+      "benefit": "LAR",
+      "before": 59.34,
+      "after": 27.18,
+      "scoring": true,
+      "scoreBefore": {
+        "home": 23,
+        "away": 19
+      },
+      "scoreAfter": {
+        "home": 23,
+        "away": 26
+      },
+      "quarter": 4,
+      "cleanText": "(No Huddle, Shotgun) M.Stafford pass deep right to K.Mumpfield for 48 yards, TOUCHDOWN. H.Mevis extra point is GOOD, Center-J.Cardona, Holder-E.Evans.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872962.json",
+      "wallclock": "2026-09-28T03:21:02Z",
+      "rank": 8
+    },
+    {
+      "id": "4018729543619",
+      "game": "401872954",
+      "match": "NYJ at DET",
+      "time": "Q4 4:06",
+      "type": "Passing Touchdown",
+      "text": "(Shotgun) G.Smith pass deep right to G.Wilson to DET 1 for 22 yards (D.Reed).Penalty on DET-D.Reed, Defensive Pass Interference, declined.New York Jets challenged the short of the goal line ruling, and the play was REVERSED.(Shotgun) G.Smith pass deep right to G.Wilson for 23 yards, TOUCHDOWN.Penalty on DET-D.Reed, Defensive Pass Interference, declined. TWO-POINT CONVERSION ATTEMPT. G.Smith pass to S.Shepard is complete. ATTEMPT SUCCEEDS.",
+      "delta": -28.700000000000003,
+      "swing": 28.700000000000003,
+      "benefit": "NYJ",
+      "before": 90.13,
+      "after": 61.42999999999999,
+      "scoring": true,
+      "scoreBefore": {
+        "home": 24,
+        "away": 16
+      },
+      "scoreAfter": {
+        "home": 24,
+        "away": 24
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) G.Smith pass deep right to G.Wilson for 23 yards, TOUCHDOWN.Penalty on DET-D.Reed, Defensive Pass Interference, declined. TWO-POINT CONVERSION ATTEMPT. G.Smith pass to S.Shepard is complete. ATTEMPT SUCCEEDS.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872954.json",
+      "wallclock": "2026-09-27T19:34:57Z",
+      "rank": 9
+    },
+    {
+      "id": "4018729564026",
+      "game": "401872956",
+      "match": "TEN at NYG",
+      "time": "Q4 0:44",
+      "type": "Pass Reception",
+      "text": "(Shotgun) C.Ward pass short left to E.Ayomanor to NYG 7 for 11 yards (J.Pinnock).",
+      "delta": -28.449999999999996,
+      "swing": 28.449999999999996,
+      "benefit": "TEN",
+      "before": 64.92,
+      "after": 36.47,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 12,
+        "away": 7
+      },
+      "scoreAfter": {
+        "home": 12,
+        "away": 7
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) C.Ward pass short left to E.Ayomanor to NYG 7 for 11 yards (J.Pinnock).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872956.json",
+      "wallclock": "2026-09-27T19:58:08Z",
+      "rank": 10
+    }
+  ],
+  "nonScoring": [
+    {
+      "id": "4018729564070",
+      "game": "401872956",
+      "match": "TEN at NYG",
+      "time": "Q4 0:24",
+      "type": "Pass Interception Return",
+      "text": "(Shotgun) C.Ward pass short left intended for E.Ayomanor INTERCEPTED by J.Holland at NYG -4. Touchback.PENALTY on NYG-A.Carter, Unsportsmanlike Conduct, 10 yards, enforced at NYG 20.",
+      "delta": 68.07,
+      "swing": 68.07,
+      "benefit": "NYG",
+      "before": 31.830000000000002,
+      "after": 99.9,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 12,
+        "away": 7
+      },
+      "scoreAfter": {
+        "home": 12,
+        "away": 7
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) C.Ward pass short left intended for E.Ayomanor INTERCEPTED by J.Holland at NYG -4. Touchback.PENALTY on NYG-A.Carter, Unsportsmanlike Conduct, 10 yards, enforced at NYG 20.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872956.json",
+      "wallclock": "2026-09-27T19:59:45Z",
+      "rank": 1
+    },
+    {
+      "id": "4018729503908",
+      "game": "401872950",
+      "match": "CIN at PIT",
+      "time": "Q4 0:53",
+      "type": "Sack Opp Fumble Recovery",
+      "text": "(Shotgun) J.Burrow sacked at PIT 46 for -8 yards (D.Harmon). FUMBLES (D.Harmon) [D.Harmon], RECOVERED by PIT-S.Joseph at CIN 49.",
+      "delta": 37.07,
+      "swing": 37.07,
+      "benefit": "PIT",
+      "before": 62.83,
+      "after": 99.9,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 30,
+        "away": 27
+      },
+      "scoreAfter": {
+        "home": 30,
+        "away": 27
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) J.Burrow sacked at PIT 46 for -8 yards (D.Harmon). FUMBLES (D.Harmon) [D.Harmon], RECOVERED by PIT-S.Joseph at CIN 49.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872950.json",
+      "wallclock": "2026-09-27T20:08:16Z",
+      "rank": 4
+    },
+    {
+      "id": "4018729564026",
+      "game": "401872956",
+      "match": "TEN at NYG",
+      "time": "Q4 0:44",
+      "type": "Pass Reception",
+      "text": "(Shotgun) C.Ward pass short left to E.Ayomanor to NYG 7 for 11 yards (J.Pinnock).",
+      "delta": -28.449999999999996,
+      "swing": 28.449999999999996,
+      "benefit": "TEN",
+      "before": 64.92,
+      "after": 36.47,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 12,
+        "away": 7
+      },
+      "scoreAfter": {
+        "home": 12,
+        "away": 7
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) C.Ward pass short left to E.Ayomanor to NYG 7 for 11 yards (J.Pinnock).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872956.json",
+      "wallclock": "2026-09-27T19:58:08Z",
+      "rank": 10
+    },
+    {
+      "id": "4018729604025",
+      "game": "401872960",
+      "match": "BAL at DAL",
+      "time": "Q4 1:54",
+      "type": "Pass Reception",
+      "text": " (Shotgun) L.Jackson pass short left to Z.Flowers to DAL 2 for 14 yards (D.Winters).",
+      "delta": -27.470000000000006,
+      "swing": 27.470000000000006,
+      "benefit": "BAL",
+      "before": 60.650000000000006,
+      "after": 33.18,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 28,
+        "away": 24
+      },
+      "scoreAfter": {
+        "home": 28,
+        "away": 24
+      },
+      "quarter": 4,
+      "cleanText": " (Shotgun) L.Jackson pass short left to Z.Flowers to DAL 2 for 14 yards (D.Winters).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872960.json",
+      "wallclock": "2026-09-27T23:24:26Z",
+      "rank": 11
+    },
+    {
+      "id": "4018729614001",
+      "game": "401872961",
+      "match": "LV at NO",
+      "time": "Q4 8:03",
+      "type": "Fumble Recovery (Own)",
+      "text": "(Shotgun) T.Shough pass short left intended for B.Lance INTERCEPTED by H.Masses [M.Koonce] at NO 43. H.Masses to NO 8 for 35 yards (J.Johnson). FUMBLES (J.Johnson), touched at NO 7, recovered by LV-A.Butler at NO 4.",
+      "delta": -24.85,
+      "swing": 24.85,
+      "benefit": "LV",
+      "before": 47.93,
+      "after": 23.080000000000002,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 27,
+        "away": 28
+      },
+      "scoreAfter": {
+        "home": 27,
+        "away": 28
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) T.Shough pass short left intended for B.Lance INTERCEPTED by H.Masses [M.Koonce] at NO 43. H.Masses to NO 8 for 35 yards (J.Johnson). FUMBLES (J.Johnson), touched at NO 7, recovered by LV-A.Butler at NO 4.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872961.json",
+      "wallclock": "2026-09-27T23:14:01Z",
+      "rank": 12
+    },
+    {
+      "id": "4018729625022",
+      "game": "401872962",
+      "match": "LAR at DEN",
+      "time": "Q4 0:03",
+      "type": "Pass Incompletion",
+      "text": "(No Huddle) M.Stafford spiked the ball to stop the clock.",
+      "delta": 24.039999999999996,
+      "swing": 24.039999999999996,
+      "benefit": "DEN",
+      "before": 63.470000000000006,
+      "after": 87.51,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 30,
+        "away": 26
+      },
+      "scoreAfter": {
+        "home": 30,
+        "away": 26
+      },
+      "quarter": 4,
+      "cleanText": "(No Huddle) M.Stafford spiked the ball to stop the clock.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872962.json",
+      "wallclock": "2026-09-28T03:51:49Z",
+      "rank": 13
+    },
+    {
+      "id": "4018729503280",
+      "game": "401872950",
+      "match": "CIN at PIT",
+      "time": "Q4 11:04",
+      "type": "Muffed Punt Recovery (Opponent)",
+      "text": "C.Johnston punts 51 yards to CIN 13, Center-C.Kuntz. K.Williams MUFFS catch, touched at CIN 16, RECOVERED by PIT-B.Skowronek at CIN 14. PIT-B.Echols was injured during the play.",
+      "delta": 22.38,
+      "swing": 22.38,
+      "benefit": "PIT",
+      "before": 29.049999999999997,
+      "after": 51.43,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 24,
+        "away": 27
+      },
+      "scoreAfter": {
+        "home": 24,
+        "away": 27
+      },
+      "quarter": 4,
+      "cleanText": "C.Johnston punts 51 yards to CIN 13, Center-C.Kuntz. K.Williams MUFFS catch, touched at CIN 16, RECOVERED by PIT-B.Skowronek at CIN 14. PIT-B.Echols was injured during the play.",
+      "isRun": false,
+      "source": "audits/epa_espn_401872950.json",
+      "wallclock": "2026-09-27T19:38:16Z",
+      "rank": 15
+    },
+    {
+      "id": "4018729554575",
+      "game": "401872955",
+      "match": "SEA at WSH",
+      "time": "Q4 1:55",
+      "type": "Rush",
+      "text": "(Shotgun) R.White right end to SEA 47 for 19 yards (J.Jobe).",
+      "delta": 22.14999999999999,
+      "swing": 22.14999999999999,
+      "benefit": "WSH",
+      "before": 61.660000000000004,
+      "after": 83.81,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 33,
+        "away": 31
+      },
+      "scoreAfter": {
+        "home": 33,
+        "away": 31
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) R.White right end to SEA 47 for 19 yards (J.Jobe).",
+      "isRun": true,
+      "source": "audits/epa_espn_401872955.json",
+      "wallclock": "2026-09-27T20:21:38Z",
+      "rank": 17
+    },
+    {
+      "id": "4018729624372",
+      "game": "401872962",
+      "match": "LAR at DEN",
+      "time": "Q4 3:26",
+      "type": "Pass Reception",
+      "text": "(Shotgun) B.Nix pass short right to P.Bryant to LA 36 for 39 yards (K.Curl).",
+      "delta": 21.4,
+      "swing": 21.4,
+      "benefit": "DEN",
+      "before": 18.98,
+      "after": 40.38,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 23,
+        "away": 26
+      },
+      "scoreAfter": {
+        "home": 23,
+        "away": 26
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) B.Nix pass short right to P.Bryant to LA 36 for 39 yards (K.Curl).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872962.json",
+      "wallclock": "2026-09-28T03:27:26Z",
+      "rank": 18
+    },
+    {
+      "id": "4018729624997",
+      "game": "401872962",
+      "match": "LAR at DEN",
+      "time": "Q4 0:16",
+      "type": "Pass Reception",
+      "text": "(Shotgun) M.Stafford pass deep right to K.Williams to DEN 14 for 20 yards (D.Key).",
+      "delta": -21.249999999999993,
+      "swing": 21.249999999999993,
+      "benefit": "LAR",
+      "before": 84.72,
+      "after": 63.470000000000006,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 30,
+        "away": 26
+      },
+      "scoreAfter": {
+        "home": 30,
+        "away": 26
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) M.Stafford pass deep right to K.Williams to DEN 14 for 20 yards (D.Key).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872962.json",
+      "wallclock": "2026-09-28T03:51:36Z",
+      "rank": 19
+    }
+  ],
+  "sequences": [
+    {
+      "game": "401872949",
+      "match": "CAR at CLE",
+      "start": "Q4 1:48",
+      "end": "Q4 1:34",
+      "before": 29.709999999999997,
+      "after": 90.71000000000001,
+      "delta": 61.000000000000014,
+      "swing": 61.000000000000014,
+      "benefit": "CLE",
+      "plays": [
+        {
+          "id": "4018729494259",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 1:48",
+          "type": "Passing Touchdown",
+          "text": "(Shotgun) D.Watson pass short left to H.Fannin for 14 yards, TOUCHDOWN. CAR-Ja.Horn was injured during the play. TWO-POINT CONVERSION ATTEMPT. D.Watson pass to D.Boston is complete. ATTEMPT SUCCEEDS.",
+          "delta": 36.17000000000001,
+          "swing": 36.17000000000001,
+          "benefit": "CLE",
+          "before": 29.709999999999997,
+          "after": 65.88000000000001,
+          "scoring": true,
+          "scoreBefore": {
+            "home": 13,
+            "away": 18
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 18
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) D.Watson pass short left to H.Fannin for 14 yards, TOUCHDOWN. CAR-Ja.Horn was injured during the play. TWO-POINT CONVERSION ATTEMPT. D.Watson pass to D.Boston is complete. ATTEMPT SUCCEEDS.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T20:08:21Z",
+          "rank": 5
+        },
+        {
+          "id": "4018729494301",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 1:48",
+          "type": "Kickoff",
+          "text": "A.Szmyt kicks 59 yards from CLV 35 to CAR 6. D.Moore to CAR 22 for 16 yards (M.Corley; E.McNeil-Warren).",
+          "delta": 9.049999999999992,
+          "swing": 9.049999999999992,
+          "benefit": "CLE",
+          "before": 65.88000000000001,
+          "after": 74.92999999999999,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 21,
+            "away": 18
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 18
+          },
+          "quarter": 4,
+          "cleanText": "A.Szmyt kicks 59 yards from CLV 35 to CAR 6. D.Moore to CAR 22 for 16 yards (M.Corley; E.McNeil-Warren).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T20:13:02Z",
+          "rank": 105
+        },
+        {
+          "id": "4018729494324",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 1:44",
+          "type": "Pass Incompletion",
+          "text": "(Shotgun) B.Young pass incomplete short left to J.Metchie (D.Ward). ** Injury Update: CAR-D.Lewis has returned to the game.",
+          "delta": 4.0100000000000025,
+          "swing": 4.0100000000000025,
+          "benefit": "CLE",
+          "before": 74.92999999999999,
+          "after": 78.94,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 21,
+            "away": 18
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 18
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) B.Young pass incomplete short left to J.Metchie (D.Ward). ** Injury Update: CAR-D.Lewis has returned to the game.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T20:13:56Z",
+          "rank": 425
+        },
+        {
+          "id": "4018729494347",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 1:40",
+          "type": "Pass Reception",
+          "text": " (Shotgun) B.Young pass short right to C.Hubbard pushed ob at CAR 22 for no gain (Q.Williams).",
+          "delta": 2.739999999999998,
+          "swing": 2.739999999999998,
+          "benefit": "CLE",
+          "before": 78.94,
+          "after": 81.67999999999999,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 21,
+            "away": 18
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 18
+          },
+          "quarter": 4,
+          "cleanText": " (Shotgun) B.Young pass short right to C.Hubbard pushed ob at CAR 22 for no gain (Q.Williams).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T20:14:31Z",
+          "rank": 714
+        },
+        {
+          "id": "4018729494377",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 1:34",
+          "type": "Sack",
+          "text": " (Shotgun) B.Young sacked at CAR 16 for -6 yards (M.Graham).",
+          "delta": 9.030000000000005,
+          "swing": 9.030000000000005,
+          "benefit": "CLE",
+          "before": 81.67999999999999,
+          "after": 90.71000000000001,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 21,
+            "away": 18
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 18
+          },
+          "quarter": 4,
+          "cleanText": " (Shotgun) B.Young sacked at CAR 16 for -6 yards (M.Graham).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T20:15:12Z",
+          "rank": 106
+        }
+      ],
+      "largestShare": 0.5929508196721311,
+      "topTenOverlap": 1
+    },
+    {
+      "game": "401872962",
+      "match": "LAR at DEN",
+      "start": "Q4 6:24",
+      "end": "Q4 4:43",
+      "before": 17.76,
+      "after": 75.68,
+      "delta": 57.92,
+      "swing": 57.92,
+      "benefit": "DEN",
+      "plays": [
+        {
+          "id": "4018729624066",
+          "game": "401872962",
+          "match": "LAR at DEN",
+          "time": "Q4 6:24",
+          "type": "Rush",
+          "text": "B.Corum right end to DEN 42 for no gain (A.Singleton; J.Elliss).",
+          "delta": 3.3299999999999996,
+          "swing": 3.3299999999999996,
+          "benefit": "DEN",
+          "before": 17.76,
+          "after": 21.09,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 16,
+            "away": 19
+          },
+          "scoreAfter": {
+            "home": 16,
+            "away": 19
+          },
+          "quarter": 4,
+          "cleanText": "B.Corum right end to DEN 42 for no gain (A.Singleton; J.Elliss).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872962.json",
+          "wallclock": "2026-09-28T03:14:48Z",
+          "rank": 551
+        },
+        {
+          "id": "4018729624088",
+          "game": "401872962",
+          "match": "LAR at DEN",
+          "time": "Q4 5:43",
+          "type": "Rush",
+          "text": "B.Corum left guard to DEN 38 for 4 yards (R.Moss; A.Singleton).",
+          "delta": -0.6099999999999994,
+          "swing": 0.6099999999999994,
+          "benefit": "LAR",
+          "before": 21.09,
+          "after": 20.48,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 16,
+            "away": 19
+          },
+          "scoreAfter": {
+            "home": 16,
+            "away": 19
+          },
+          "quarter": 4,
+          "cleanText": "B.Corum left guard to DEN 38 for 4 yards (R.Moss; A.Singleton).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872962.json",
+          "wallclock": "2026-09-28T03:15:29Z",
+          "rank": 1773
+        },
+        {
+          "id": "4018729624110",
+          "game": "401872962",
+          "match": "LAR at DEN",
+          "time": "Q4 4:49",
+          "type": "Interception Return Touchdown",
+          "text": "(Shotgun) M.Stafford pass short left intended for K.Williams INTERCEPTED by T.Hufanga at DEN 34. T.Hufanga for 66 yards, TOUCHDOWN. W.Lutz extra point is GOOD, Center-M.Fraboni, Holder-J.Crawshaw.",
+          "delta": 50.38,
+          "swing": 50.38,
+          "benefit": "DEN",
+          "before": 20.48,
+          "after": 70.86,
+          "scoring": true,
+          "scoreBefore": {
+            "home": 16,
+            "away": 19
+          },
+          "scoreAfter": {
+            "home": 23,
+            "away": 19
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) M.Stafford pass short left intended for K.Williams INTERCEPTED by T.Hufanga at DEN 34. T.Hufanga for 66 yards, TOUCHDOWN. W.Lutz extra point is GOOD, Center-M.Fraboni, Holder-J.Crawshaw.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872962.json",
+          "wallclock": "2026-09-28T03:16:11Z",
+          "rank": 2
+        },
+        {
+          "id": "4018729624153",
+          "game": "401872962",
+          "match": "LAR at DEN",
+          "time": "Q4 4:49",
+          "type": "Kickoff",
+          "text": "W.Lutz kicks 61 yards from DEN 35 to LA 4. X.Smith to LA 23 for 19 yards (D.Key).",
+          "delta": 0.14999999999999458,
+          "swing": 0.14999999999999458,
+          "benefit": "DEN",
+          "before": 70.86,
+          "after": 71.00999999999999,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 23,
+            "away": 19
+          },
+          "scoreAfter": {
+            "home": 23,
+            "away": 19
+          },
+          "quarter": 4,
+          "cleanText": "W.Lutz kicks 61 yards from DEN 35 to LA 4. X.Smith to LA 23 for 19 yards (D.Key).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872962.json",
+          "wallclock": "2026-09-28T03:18:44Z",
+          "rank": 2137
+        },
+        {
+          "id": "4018729624176",
+          "game": "401872962",
+          "match": "LAR at DEN",
+          "time": "Q4 4:43",
+          "type": "Sack",
+          "text": "(Shotgun) M.Stafford sacked at LA 22 for -1 yards (E.Uwazurike).",
+          "delta": 4.670000000000007,
+          "swing": 4.670000000000007,
+          "benefit": "DEN",
+          "before": 71.00999999999999,
+          "after": 75.68,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 23,
+            "away": 19
+          },
+          "scoreAfter": {
+            "home": 23,
+            "away": 19
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) M.Stafford sacked at LA 22 for -1 yards (E.Uwazurike).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872962.json",
+          "wallclock": "2026-09-28T03:19:43Z",
+          "rank": 331
+        }
+      ],
+      "largestShare": 0.8698204419889503,
+      "topTenOverlap": 1
+    },
+    {
+      "game": "401872961",
+      "match": "LV at NO",
+      "start": "Q4 8:41",
+      "end": "Q4 6:22",
+      "before": 50.32,
+      "after": 14.17,
+      "delta": -36.15,
+      "swing": 36.15,
+      "benefit": "LV",
+      "plays": [
+        {
+          "id": "4018729613976",
+          "game": "401872961",
+          "match": "LV at NO",
+          "time": "Q4 8:41",
+          "type": "Pass Reception",
+          "text": "(Shotgun) T.Shough pass short right to K.Miller to NO 31 for 1 yard (N.Dean).",
+          "delta": -2.389999999999998,
+          "swing": 2.389999999999998,
+          "benefit": "LV",
+          "before": 50.32,
+          "after": 47.93,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 28
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 28
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) T.Shough pass short right to K.Miller to NO 31 for 1 yard (N.Dean).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872961.json",
+          "wallclock": "2026-09-27T23:13:24Z",
+          "rank": 824
+        },
+        {
+          "id": "4018729614001",
+          "game": "401872961",
+          "match": "LV at NO",
+          "time": "Q4 8:03",
+          "type": "Fumble Recovery (Own)",
+          "text": "(Shotgun) T.Shough pass short left intended for B.Lance INTERCEPTED by H.Masses [M.Koonce] at NO 43. H.Masses to NO 8 for 35 yards (J.Johnson). FUMBLES (J.Johnson), touched at NO 7, recovered by LV-A.Butler at NO 4.",
+          "delta": -24.85,
+          "swing": 24.85,
+          "benefit": "LV",
+          "before": 47.93,
+          "after": 23.080000000000002,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 28
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 28
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) T.Shough pass short left intended for B.Lance INTERCEPTED by H.Masses [M.Koonce] at NO 43. H.Masses to NO 8 for 35 yards (J.Johnson). FUMBLES (J.Johnson), touched at NO 7, recovered by LV-A.Butler at NO 4.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872961.json",
+          "wallclock": "2026-09-27T23:14:01Z",
+          "rank": 12
+        },
+        {
+          "id": "4018729614049",
+          "game": "401872961",
+          "match": "LV at NO",
+          "time": "Q4 7:48",
+          "type": "Rush",
+          "text": "A.Jeanty right guard to NO 2 for 2 yards (D.Godchaux).",
+          "delta": -0.2600000000000019,
+          "swing": 0.2600000000000019,
+          "benefit": "LV",
+          "before": 23.080000000000002,
+          "after": 22.82,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 28
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 28
+          },
+          "quarter": 4,
+          "cleanText": "A.Jeanty right guard to NO 2 for 2 yards (D.Godchaux).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872961.json",
+          "wallclock": "2026-09-27T23:15:28Z",
+          "rank": 2042
+        },
+        {
+          "id": "4018729614071",
+          "game": "401872961",
+          "match": "LV at NO",
+          "time": "Q4 7:10",
+          "type": "Rush",
+          "text": "T.Zuhn reported in as eligible.  A.Jeanty up the middle to NO 4 for -2 yards (K.Boyd).",
+          "delta": 3.4800000000000026,
+          "swing": 3.4800000000000026,
+          "benefit": "NO",
+          "before": 22.82,
+          "after": 26.3,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 28
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 28
+          },
+          "quarter": 4,
+          "cleanText": "T.Zuhn reported in as eligible.  A.Jeanty up the middle to NO 4 for -2 yards (K.Boyd).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872961.json",
+          "wallclock": "2026-09-27T23:16:06Z",
+          "rank": 515
+        },
+        {
+          "id": "4018729614095",
+          "game": "401872961",
+          "match": "LV at NO",
+          "time": "Q4 6:22",
+          "type": "Passing Touchdown",
+          "text": "(Shotgun) K.Cousins pass short left to B.Bowers for 4 yards, TOUCHDOWN. M.Gay extra point is GOOD, Center-A.Ward, Holder-A.Cole.",
+          "delta": -12.130000000000003,
+          "swing": 12.130000000000003,
+          "benefit": "LV",
+          "before": 26.3,
+          "after": 14.17,
+          "scoring": true,
+          "scoreBefore": {
+            "home": 27,
+            "away": 28
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 35
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) K.Cousins pass short left to B.Bowers for 4 yards, TOUCHDOWN. M.Gay extra point is GOOD, Center-A.Ward, Holder-A.Cole.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872961.json",
+          "wallclock": "2026-09-27T23:16:49Z",
+          "rank": 54
+        }
+      ],
+      "largestShare": 0.6874135546334718,
+      "topTenOverlap": 0
+    },
+    {
+      "game": "401872950",
+      "match": "CIN at PIT",
+      "start": "Q4 2:00",
+      "end": "Q4 0:44",
+      "before": 65.44,
+      "after": 99.9,
+      "delta": 34.46000000000001,
+      "swing": 34.46000000000001,
+      "benefit": "PIT",
+      "plays": [
+        {
+          "id": "4018729503821",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 2:00",
+          "type": "Pass Reception",
+          "text": "(Shotgun) J.Burrow pass short right to C.Brown to CIN 43 for -4 yards (P.Queen) [K.Benton].",
+          "delta": 11.830000000000007,
+          "swing": 11.830000000000007,
+          "benefit": "PIT",
+          "before": 65.44,
+          "after": 77.27000000000001,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 30,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 30,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) J.Burrow pass short right to C.Brown to CIN 43 for -4 yards (P.Queen) [K.Benton].",
+          "isRun": false,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T20:06:34Z",
+          "rank": 57
+        },
+        {
+          "id": "4018729503853",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 1:25",
+          "type": "Pass Reception",
+          "text": "(No Huddle, Shotgun) J.Burrow pass short left to M.Gesicki to CIN 49 for 6 yards (R.Jenkins).",
+          "delta": -2.970000000000006,
+          "swing": 2.970000000000006,
+          "benefit": "CIN",
+          "before": 77.27000000000001,
+          "after": 74.3,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 30,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 30,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "(No Huddle, Shotgun) J.Burrow pass short left to M.Gesicki to CIN 49 for 6 yards (R.Jenkins).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T20:07:09Z",
+          "rank": 638
+        },
+        {
+          "id": "4018729503878",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 0:58",
+          "type": "Pass Reception",
+          "text": "(No Huddle, Shotgun) J.Burrow pass short right to J.Chase ran ob at PIT 38 for 13 yards (D.Everette).",
+          "delta": -11.470000000000002,
+          "swing": 11.470000000000002,
+          "benefit": "CIN",
+          "before": 74.3,
+          "after": 62.83,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 30,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 30,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "(No Huddle, Shotgun) J.Burrow pass short right to J.Chase ran ob at PIT 38 for 13 yards (D.Everette).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T20:07:36Z",
+          "rank": 62
+        },
+        {
+          "id": "4018729503908",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 0:53",
+          "type": "Sack Opp Fumble Recovery",
+          "text": "(Shotgun) J.Burrow sacked at PIT 46 for -8 yards (D.Harmon). FUMBLES (D.Harmon) [D.Harmon], RECOVERED by PIT-S.Joseph at CIN 49.",
+          "delta": 37.07,
+          "swing": 37.07,
+          "benefit": "PIT",
+          "before": 62.83,
+          "after": 99.9,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 30,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 30,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) J.Burrow sacked at PIT 46 for -8 yards (D.Harmon). FUMBLES (D.Harmon) [D.Harmon], RECOVERED by PIT-S.Joseph at CIN 49.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T20:08:16Z",
+          "rank": 4
+        },
+        {
+          "id": "4018729503938",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 0:44",
+          "type": "Rush",
+          "text": "A.Rodgers kneels to 50 for -1 yards.",
+          "delta": 0.0,
+          "swing": 0.0,
+          "benefit": "PIT",
+          "before": 99.9,
+          "after": 99.9,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 30,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 30,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "A.Rodgers kneels to 50 for -1 yards.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T20:10:48Z",
+          "rank": 2293
+        }
+      ],
+      "largestShare": 1.0757399883923386,
+      "topTenOverlap": 1
+    },
+    {
+      "game": "401872960",
+      "match": "BAL at DAL",
+      "start": "Q4 1:30",
+      "end": "Q4 1:14",
+      "before": 17.51,
+      "after": 51.82,
+      "delta": 34.31,
+      "swing": 34.31,
+      "benefit": "DAL",
+      "plays": [
+        {
+          "id": "4018729604227",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 1:30",
+          "type": "Kickoff",
+          "text": "T.Loop kicks 65 yards from BLT 35 to end zone, Touchback to the DAL 35.",
+          "delta": 6.359999999999999,
+          "swing": 6.359999999999999,
+          "benefit": "DAL",
+          "before": 17.51,
+          "after": 23.87,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 28,
+            "away": 31
+          },
+          "scoreAfter": {
+            "home": 28,
+            "away": 31
+          },
+          "quarter": 4,
+          "cleanText": "T.Loop kicks 65 yards from BLT 35 to end zone, Touchback to the DAL 35.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T23:31:41Z",
+          "rank": 203
+        },
+        {
+          "id": "4018729604244",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 1:30",
+          "type": "Pass Reception",
+          "text": "(Shotgun) D.Prescott pass short left to R.Flournoy pushed ob at DAL 48 for 13 yards (J.Hawkins).",
+          "delta": 6.650000000000003,
+          "swing": 6.650000000000003,
+          "benefit": "DAL",
+          "before": 23.87,
+          "after": 30.520000000000003,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 28,
+            "away": 31
+          },
+          "scoreAfter": {
+            "home": 28,
+            "away": 31
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) D.Prescott pass short left to R.Flournoy pushed ob at DAL 48 for 13 yards (J.Hawkins).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T23:32:23Z",
+          "rank": 188
+        },
+        {
+          "id": "4018729604274",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 1:24",
+          "type": "Pass Incompletion",
+          "text": "(No Huddle, Shotgun) D.Prescott pass incomplete short left to G.Pickens.",
+          "delta": -6.130000000000003,
+          "swing": 6.130000000000003,
+          "benefit": "BAL",
+          "before": 30.520000000000003,
+          "after": 24.39,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 28,
+            "away": 31
+          },
+          "scoreAfter": {
+            "home": 28,
+            "away": 31
+          },
+          "quarter": 4,
+          "cleanText": "(No Huddle, Shotgun) D.Prescott pass incomplete short left to G.Pickens.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T23:33:00Z",
+          "rank": 220
+        },
+        {
+          "id": "4018729604297",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 1:20",
+          "type": "Pass Reception",
+          "text": "(Shotgun) D.Prescott pass short right to C.Lamb pushed ob at BLT 38 for 14 yards (M.Starks).",
+          "delta": 13.019999999999998,
+          "swing": 13.019999999999998,
+          "benefit": "DAL",
+          "before": 24.39,
+          "after": 37.41,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 28,
+            "away": 31
+          },
+          "scoreAfter": {
+            "home": 28,
+            "away": 31
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) D.Prescott pass short right to C.Lamb pushed ob at BLT 38 for 14 yards (M.Starks).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T23:33:37Z",
+          "rank": 45
+        },
+        {
+          "id": "4018729604327",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 1:14",
+          "type": "Pass Reception",
+          "text": " (No Huddle, Shotgun) D.Prescott pass short left to R.Flournoy pushed ob at BLT 29 for 9 yards (C.Rivers) [T.Hendrickson].",
+          "delta": 14.41,
+          "swing": 14.41,
+          "benefit": "DAL",
+          "before": 37.41,
+          "after": 51.82,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 28,
+            "away": 31
+          },
+          "scoreAfter": {
+            "home": 28,
+            "away": 31
+          },
+          "quarter": 4,
+          "cleanText": " (No Huddle, Shotgun) D.Prescott pass short left to R.Flournoy pushed ob at BLT 29 for 9 yards (C.Rivers) [T.Hendrickson].",
+          "isRun": false,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T23:34:19Z",
+          "rank": 28
+        }
+      ],
+      "largestShare": 0.41999417079568635,
+      "topTenOverlap": 0
+    },
+    {
+      "game": "401872960",
+      "match": "BAL at DAL",
+      "start": "Q4 13:22",
+      "end": "Q4 11:52",
+      "before": 19.3,
+      "after": 49.830000000000005,
+      "delta": 30.530000000000005,
+      "swing": 30.530000000000005,
+      "benefit": "DAL",
+      "plays": [
+        {
+          "id": "4018729603302",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 13:22",
+          "type": "Rush",
+          "text": "(Shotgun) D.Henry left guard for 2 yards, TOUCHDOWN.The Replay Official reviewed the runner broke the plane ruling, and the play was REVERSED.(Shotgun) D.Henry left guard to DAL 1 for 1 yard (J.Barham; O.Ogbonnia).",
+          "delta": 7.369999999999999,
+          "swing": 7.369999999999999,
+          "benefit": "DAL",
+          "before": 19.3,
+          "after": 26.669999999999998,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 21,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) D.Henry left guard to DAL 1 for 1 yard (J.Barham; O.Ogbonnia).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T22:54:30Z",
+          "rank": 154
+        },
+        {
+          "id": "4018729603352",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 13:07",
+          "type": "Rush",
+          "text": "D.Henry left guard to DAL 4 for -3 yards (J.Barham).",
+          "delta": 5.9300000000000015,
+          "swing": 5.9300000000000015,
+          "benefit": "DAL",
+          "before": 26.669999999999998,
+          "after": 32.6,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 21,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": "D.Henry left guard to DAL 4 for -3 yards (J.Barham).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T22:58:14Z",
+          "rank": 230
+        },
+        {
+          "id": "4018729603374",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 13:03",
+          "type": "Rush",
+          "text": " J.Williams left guard to DAL 5 for 1 yard (T.Simpson).",
+          "delta": -1.930000000000004,
+          "swing": 1.930000000000004,
+          "benefit": "BAL",
+          "before": 32.6,
+          "after": 30.669999999999998,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 21,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": " J.Williams left guard to DAL 5 for 1 yard (T.Simpson).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T22:59:19Z",
+          "rank": 1003
+        },
+        {
+          "id": "4018729603396",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 12:25",
+          "type": "Pass Reception",
+          "text": "(Shotgun) D.Prescott pass deep left to C.Lamb pushed ob at BLT 46 for 49 yards (M.Humphrey).",
+          "delta": 13.560000000000006,
+          "swing": 13.560000000000006,
+          "benefit": "DAL",
+          "before": 30.669999999999998,
+          "after": 44.230000000000004,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 21,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) D.Prescott pass deep left to C.Lamb pushed ob at BLT 46 for 49 yards (M.Humphrey).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T22:59:57Z",
+          "rank": 35
+        },
+        {
+          "id": "4018729603421",
+          "game": "401872960",
+          "match": "BAL at DAL",
+          "time": "Q4 11:52",
+          "type": "Pass Reception",
+          "text": "(Shotgun) D.Prescott pass short right to B.Spann-Ford to BLT 27 for 19 yards (M.Green) [T.Hendrickson].",
+          "delta": 5.6,
+          "swing": 5.6,
+          "benefit": "DAL",
+          "before": 44.230000000000004,
+          "after": 49.830000000000005,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 21,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 21,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) D.Prescott pass short right to B.Spann-Ford to BLT 27 for 19 yards (M.Green) [T.Hendrickson].",
+          "isRun": false,
+          "source": "audits/epa_espn_401872960.json",
+          "wallclock": "2026-09-27T23:00:43Z",
+          "rank": 247
+        }
+      ],
+      "largestShare": 0.4441532918440879,
+      "topTenOverlap": 0
+    },
+    {
+      "game": "401872951",
+      "match": "HOU at IND",
+      "start": "Q4 4:45",
+      "end": "Q4 2:52",
+      "before": 86.97,
+      "after": 56.75,
+      "delta": -30.22,
+      "swing": 30.22,
+      "benefit": "HOU",
+      "plays": [
+        {
+          "id": "4018729513552",
+          "game": "401872951",
+          "match": "HOU at IND",
+          "time": "Q4 4:45",
+          "type": "Sack Opp Fumble Recovery",
+          "text": "(Shotgun) D.Jones sacked at HST 45 for -6 yards (W.Anderson). FUMBLES (W.Anderson) [W.Anderson], RECOVERED by HST-T.Togiai at HST 46. Fumble Forced by 55-D.Hunter.",
+          "delta": -14.090000000000003,
+          "swing": 14.090000000000003,
+          "benefit": "HOU",
+          "before": 86.97,
+          "after": 72.88,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 16,
+            "away": 10
+          },
+          "scoreAfter": {
+            "home": 16,
+            "away": 10
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) D.Jones sacked at HST 45 for -6 yards (W.Anderson). FUMBLES (W.Anderson) [W.Anderson], RECOVERED by HST-T.Togiai at HST 46. Fumble Forced by 55-D.Hunter.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872951.json",
+          "wallclock": "2026-09-27T19:42:32Z",
+          "rank": 31
+        },
+        {
+          "id": "4018729513585",
+          "game": "401872951",
+          "match": "HOU at IND",
+          "time": "Q4 4:40",
+          "type": "Rush",
+          "text": "W.Marks right tackle to IND 45 for 9 yards (A.Davis-Gaither; A.Haulcy). ** Injury Update: IND-A.Gardner has returned to the game.",
+          "delta": -4.300000000000004,
+          "swing": 4.300000000000004,
+          "benefit": "HOU",
+          "before": 72.88,
+          "after": 68.58,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 16,
+            "away": 10
+          },
+          "scoreAfter": {
+            "home": 16,
+            "away": 10
+          },
+          "quarter": 4,
+          "cleanText": "W.Marks right tackle to IND 45 for 9 yards (A.Davis-Gaither; A.Haulcy). ** Injury Update: IND-A.Gardner has returned to the game.",
+          "isRun": true,
+          "source": "audits/epa_espn_401872951.json",
+          "wallclock": "2026-09-27T19:44:24Z",
+          "rank": 378
+        },
+        {
+          "id": "4018729513607",
+          "game": "401872951",
+          "match": "HOU at IND",
+          "time": "Q4 3:59",
+          "type": "Rush",
+          "text": "B.Fisher reported in as eligible.  X.Hutchinson right end to IND 44 for 1 yard (A.Davis-Gaither).",
+          "delta": 1.6199999999999992,
+          "swing": 1.6199999999999992,
+          "benefit": "IND",
+          "before": 68.58,
+          "after": 70.19999999999999,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 16,
+            "away": 10
+          },
+          "scoreAfter": {
+            "home": 16,
+            "away": 10
+          },
+          "quarter": 4,
+          "cleanText": "B.Fisher reported in as eligible.  X.Hutchinson right end to IND 44 for 1 yard (A.Davis-Gaither).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872951.json",
+          "wallclock": "2026-09-27T19:45:03Z",
+          "rank": 1147
+        },
+        {
+          "id": "4018729513634",
+          "game": "401872951",
+          "match": "HOU at IND",
+          "time": "Q4 3:21",
+          "type": "Pass Reception",
+          "text": "(Shotgun) C.Stroud pass deep right to X.Hutchinson to IND 27 for 17 yards (C.Ward). HST-X.Hutchinson was injured during the play.",
+          "delta": -4.249999999999998,
+          "swing": 4.249999999999998,
+          "benefit": "HOU",
+          "before": 70.19999999999999,
+          "after": 65.95,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 16,
+            "away": 10
+          },
+          "scoreAfter": {
+            "home": 16,
+            "away": 10
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) C.Stroud pass deep right to X.Hutchinson to IND 27 for 17 yards (C.Ward). HST-X.Hutchinson was injured during the play.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872951.json",
+          "wallclock": "2026-09-27T19:45:42Z",
+          "rank": 385
+        },
+        {
+          "id": "4018729513662",
+          "game": "401872951",
+          "match": "HOU at IND",
+          "time": "Q4 2:52",
+          "type": "Pass Reception",
+          "text": "C.Stroud pass short middle to K.Boutte to IND 12 for 15 yards (A.Gardner).",
+          "delta": -9.199999999999998,
+          "swing": 9.199999999999998,
+          "benefit": "HOU",
+          "before": 65.95,
+          "after": 56.75,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 16,
+            "away": 10
+          },
+          "scoreAfter": {
+            "home": 16,
+            "away": 10
+          },
+          "quarter": 4,
+          "cleanText": "C.Stroud pass short middle to K.Boutte to IND 12 for 15 yards (A.Gardner).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872951.json",
+          "wallclock": "2026-09-27T19:47:12Z",
+          "rank": 99
+        }
+      ],
+      "largestShare": 0.46624751819986776,
+      "topTenOverlap": 0
+    },
+    {
+      "game": "401872955",
+      "match": "SEA at WSH",
+      "start": "Q4 4:17",
+      "end": "Q4 3:46",
+      "before": 60.28,
+      "after": 88.63,
+      "delta": 28.349999999999994,
+      "swing": 28.349999999999994,
+      "benefit": "WSH",
+      "plays": [
+        {
+          "id": "4018729554236",
+          "game": "401872955",
+          "match": "SEA at WSH",
+          "time": "Q4 4:17",
+          "type": "Pass Incompletion",
+          "text": "(Shotgun) S.Darnold pass incomplete short right to J.Price (R.Douglas) [O.Oweh].",
+          "delta": 2.8100000000000014,
+          "swing": 2.8100000000000014,
+          "benefit": "WSH",
+          "before": 60.28,
+          "after": 63.09,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) S.Darnold pass incomplete short right to J.Price (R.Douglas) [O.Oweh].",
+          "isRun": false,
+          "source": "audits/epa_espn_401872955.json",
+          "wallclock": "2026-09-27T20:07:59Z",
+          "rank": 687
+        },
+        {
+          "id": "4018729554262",
+          "game": "401872955",
+          "match": "SEA at WSH",
+          "time": "Q4 3:57",
+          "type": "Interception Return Touchdown",
+          "text": "S.Darnold pass short middle intended for A.Barner INTERCEPTED by K.Medrano at 50. K.Medrano for 50 yards, TOUCHDOWN.PENALTY on WAS, Unsportsmanlike Conduct, 15 yards, enforced between downs. D.Stevens extra point is No Good, Wide Left, Center-T.Ott, Holder-T.Way.",
+          "delta": 34.099999999999994,
+          "swing": 34.099999999999994,
+          "benefit": "WSH",
+          "before": 63.09,
+          "after": 97.19,
+          "scoring": true,
+          "scoreBefore": {
+            "home": 27,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 33,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": "S.Darnold pass short middle intended for A.Barner INTERCEPTED by K.Medrano at 50. K.Medrano for 50 yards, TOUCHDOWN.PENALTY on WAS, Unsportsmanlike Conduct, 15 yards, enforced between downs. D.Stevens extra point is No Good, Wide Left, Center-T.Ott, Holder-T.Way.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872955.json",
+          "wallclock": "2026-09-27T20:08:43Z",
+          "rank": 6
+        },
+        {
+          "id": "4018729554316",
+          "game": "401872955",
+          "match": "SEA at WSH",
+          "time": "Q4 3:57",
+          "type": "Kickoff",
+          "text": "D.Stevens kicks 62 yards from WAS 35 to SEA 3. T.Horton to SEA 32 for 29 yards (J.Josephs; A.Kaho).",
+          "delta": -3.059999999999996,
+          "swing": 3.059999999999996,
+          "benefit": "SEA",
+          "before": 97.19,
+          "after": 94.13,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 33,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 33,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": "D.Stevens kicks 62 yards from WAS 35 to SEA 3. T.Horton to SEA 32 for 29 yards (J.Josephs; A.Kaho).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872955.json",
+          "wallclock": "2026-09-27T20:11:38Z",
+          "rank": 618
+        },
+        {
+          "id": "4018729554339",
+          "game": "401872955",
+          "match": "SEA at WSH",
+          "time": "Q4 3:52",
+          "type": "Pass Reception",
+          "text": "(Shotgun) S.Darnold pass deep right to J.Smith-Njigba pushed ob at 50 for 18 yards (J.Reaves).",
+          "delta": -3.2399999999999984,
+          "swing": 3.2399999999999984,
+          "benefit": "SEA",
+          "before": 94.13,
+          "after": 90.89,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 33,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 33,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) S.Darnold pass deep right to J.Smith-Njigba pushed ob at 50 for 18 yards (J.Reaves).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872955.json",
+          "wallclock": "2026-09-27T20:12:26Z",
+          "rank": 571
+        },
+        {
+          "id": "4018729554374",
+          "game": "401872955",
+          "match": "SEA at WSH",
+          "time": "Q4 3:46",
+          "type": "Pass Reception",
+          "text": "(Shotgun) S.Darnold pass short middle to J.Smith-Njigba to WAS 39 for 11 yards (S.Styles).",
+          "delta": -2.2600000000000064,
+          "swing": 2.2600000000000064,
+          "benefit": "SEA",
+          "before": 90.89,
+          "after": 88.63,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 33,
+            "away": 24
+          },
+          "scoreAfter": {
+            "home": 33,
+            "away": 24
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) S.Darnold pass short middle to J.Smith-Njigba to WAS 39 for 11 yards (S.Styles).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872955.json",
+          "wallclock": "2026-09-27T20:13:06Z",
+          "rank": 860
+        }
+      ],
+      "largestShare": 1.2028218694885362,
+      "topTenOverlap": 1
+    },
+    {
+      "game": "401872950",
+      "match": "CIN at PIT",
+      "start": "Q4 7:46",
+      "end": "Q4 5:23",
+      "before": 47.38,
+      "after": 75.71,
+      "delta": 28.32999999999999,
+      "swing": 28.32999999999999,
+      "benefit": "PIT",
+      "plays": [
+        {
+          "id": "4018729503501",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 7:46",
+          "type": "Punt",
+          "text": "R.Rehkow punts 43 yards to PIT 8, Center-W.Wagner, fair catch by K.Wetjen.",
+          "delta": -4.23,
+          "swing": 4.23,
+          "benefit": "CIN",
+          "before": 47.38,
+          "after": 43.15,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "R.Rehkow punts 43 yards to PIT 8, Center-W.Wagner, fair catch by K.Wetjen.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T19:48:30Z",
+          "rank": 387
+        },
+        {
+          "id": "4018729503521",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 7:39",
+          "type": "Rush",
+          "text": "J.Warren up the middle to CIN 5 for 87 yards (J.Battle).PENALTY on PIT-D.Metcalf, Offensive Holding, 7 yards, enforced at PIT 14.",
+          "delta": -0.3400000000000014,
+          "swing": 0.3400000000000014,
+          "benefit": "CIN",
+          "before": 43.15,
+          "after": 42.809999999999995,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "J.Warren up the middle to CIN 5 for 87 yards (J.Battle).PENALTY on PIT-D.Metcalf, Offensive Holding, 7 yards, enforced at PIT 14.",
+          "isRun": true,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T19:51:32Z",
+          "rank": 1973
+        },
+        {
+          "id": "4018729503566",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 7:02",
+          "type": "Pass Reception",
+          "text": "(Shotgun) A.Rodgers pass short middle to D.Metcalf to PIT 21 for 14 yards (K.Dugger) [J.Allen].",
+          "delta": 4.770000000000002,
+          "swing": 4.770000000000002,
+          "benefit": "PIT",
+          "before": 42.809999999999995,
+          "after": 47.58,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) A.Rodgers pass short middle to D.Metcalf to PIT 21 for 14 yards (K.Dugger) [J.Allen].",
+          "isRun": false,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T19:53:21Z",
+          "rank": 316
+        },
+        {
+          "id": "4018729503591",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 6:16",
+          "type": "Pass Reception",
+          "text": "A.Rodgers pass short right to D.Washington to CIN 32 for 47 yards (K.Dugger).",
+          "delta": 15.159999999999997,
+          "swing": 15.159999999999997,
+          "benefit": "PIT",
+          "before": 47.58,
+          "after": 62.739999999999995,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "A.Rodgers pass short right to D.Washington to CIN 32 for 47 yards (K.Dugger).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T19:54:07Z",
+          "rank": 26
+        },
+        {
+          "id": "4018729503616",
+          "game": "401872950",
+          "match": "CIN at PIT",
+          "time": "Q4 5:23",
+          "type": "Rush",
+          "text": "J.Warren left guard to CIN 6 for 26 yards (T.Davis).",
+          "delta": 12.970000000000004,
+          "swing": 12.970000000000004,
+          "benefit": "PIT",
+          "before": 62.739999999999995,
+          "after": 75.71,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 27,
+            "away": 27
+          },
+          "scoreAfter": {
+            "home": 27,
+            "away": 27
+          },
+          "quarter": 4,
+          "cleanText": "J.Warren left guard to CIN 6 for 26 yards (T.Davis).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872950.json",
+          "wallclock": "2026-09-27T19:55:00Z",
+          "rank": 46
+        }
+      ],
+      "largestShare": 0.5351217790328274,
+      "topTenOverlap": 0
+    },
+    {
+      "game": "401872949",
+      "match": "CAR at CLE",
+      "start": "Q4 6:49",
+      "end": "Q4 4:25",
+      "before": 44.190000000000005,
+      "after": 16.34,
+      "delta": -27.850000000000005,
+      "swing": 27.850000000000005,
+      "benefit": "CAR",
+      "plays": [
+        {
+          "id": "4018729493831",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 6:49",
+          "type": "Rush",
+          "text": "(Shotgun) C.Hubbard left guard to 50 for 3 yards (M.Collins; J.Verse).",
+          "delta": 2.1100000000000008,
+          "swing": 2.1100000000000008,
+          "benefit": "CLE",
+          "before": 44.190000000000005,
+          "after": 46.300000000000004,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 13,
+            "away": 12
+          },
+          "scoreAfter": {
+            "home": 13,
+            "away": 12
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) C.Hubbard left guard to 50 for 3 yards (M.Collins; J.Verse).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T19:49:28Z",
+          "rank": 920
+        },
+        {
+          "id": "4018729493853",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 6:23",
+          "type": "Rush",
+          "text": "(No Huddle) C.Hubbard left guard to CLV 39 for 11 yards (R.Hickman).",
+          "delta": -6.990000000000002,
+          "swing": 6.990000000000002,
+          "benefit": "CAR",
+          "before": 46.300000000000004,
+          "after": 39.31,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 13,
+            "away": 12
+          },
+          "scoreAfter": {
+            "home": 13,
+            "away": 12
+          },
+          "quarter": 4,
+          "cleanText": "(No Huddle) C.Hubbard left guard to CLV 39 for 11 yards (R.Hickman).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T19:49:53Z",
+          "rank": 170
+        },
+        {
+          "id": "4018729493875",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 5:47",
+          "type": "Rush",
+          "text": "C.Hubbard left guard to CLV 23 for 16 yards (R.Hickman).",
+          "delta": -6.030000000000002,
+          "swing": 6.030000000000002,
+          "benefit": "CAR",
+          "before": 39.31,
+          "after": 33.28,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 13,
+            "away": 12
+          },
+          "scoreAfter": {
+            "home": 13,
+            "away": 12
+          },
+          "quarter": 4,
+          "cleanText": "C.Hubbard left guard to CLV 23 for 16 yards (R.Hickman).",
+          "isRun": true,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T19:50:30Z",
+          "rank": 225
+        },
+        {
+          "id": "4018729493897",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 5:10",
+          "type": "Pass Reception",
+          "text": "B.Young pass short left to T.Tremble to CLV 8 for 15 yards (M.Blackmon).",
+          "delta": -5.709999999999998,
+          "swing": 5.709999999999998,
+          "benefit": "CAR",
+          "before": 33.28,
+          "after": 27.57,
+          "scoring": false,
+          "scoreBefore": {
+            "home": 13,
+            "away": 12
+          },
+          "scoreAfter": {
+            "home": 13,
+            "away": 12
+          },
+          "quarter": 4,
+          "cleanText": "B.Young pass short left to T.Tremble to CLV 8 for 15 yards (M.Blackmon).",
+          "isRun": false,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T19:51:07Z",
+          "rank": 239
+        },
+        {
+          "id": "4018729493922",
+          "game": "401872949",
+          "match": "CAR at CLE",
+          "time": "Q4 4:25",
+          "type": "Passing Touchdown",
+          "text": "(Shotgun) B.Young pass short left to J.Metchie for 8 yards, TOUCHDOWN. TWO-POINT CONVERSION ATTEMPT. C.Hubbard rushes up the middle. ATTEMPT FAILS. CAR-D.Lewis was injured during the play.",
+          "delta": -11.23,
+          "swing": 11.23,
+          "benefit": "CAR",
+          "before": 27.57,
+          "after": 16.34,
+          "scoring": true,
+          "scoreBefore": {
+            "home": 13,
+            "away": 12
+          },
+          "scoreAfter": {
+            "home": 13,
+            "away": 18
+          },
+          "quarter": 4,
+          "cleanText": "(Shotgun) B.Young pass short left to J.Metchie for 8 yards, TOUCHDOWN. TWO-POINT CONVERSION ATTEMPT. C.Hubbard rushes up the middle. ATTEMPT FAILS. CAR-D.Lewis was injured during the play.",
+          "isRun": false,
+          "source": "audits/epa_espn_401872949.json",
+          "wallclock": "2026-09-27T19:51:48Z",
+          "rank": 64
+        }
+      ],
+      "largestShare": 0.40323159784560136,
+      "topTenOverlap": 0
+    }
+  ],
+  "cohorts": [
+    {
+      "type": "Rush",
+      "n": 740,
+      "leader": {
+        "id": "4018729554575",
+        "game": "401872955",
+        "match": "SEA at WSH",
+        "time": "Q4 1:55",
+        "type": "Rush",
+        "text": "(Shotgun) R.White right end to SEA 47 for 19 yards (J.Jobe).",
+        "delta": 22.14999999999999,
+        "swing": 22.14999999999999,
+        "benefit": "WSH",
+        "before": 61.660000000000004,
+        "after": 83.81,
+        "scoring": false,
+        "scoreBefore": {
+          "home": 33,
+          "away": 31
+        },
+        "scoreAfter": {
+          "home": 33,
+          "away": 31
+        },
+        "quarter": 4,
+        "cleanText": "(Shotgun) R.White right end to SEA 47 for 19 yards (J.Jobe).",
+        "isRun": true,
+        "source": "audits/epa_espn_401872955.json",
+        "wallclock": "2026-09-27T20:21:38Z",
+        "rank": 17
+      },
+      "median": 0.9600000000000053
+    },
+    {
+      "type": "Pass Reception",
+      "n": 635,
+      "leader": {
+        "id": "4018729564026",
+        "game": "401872956",
+        "match": "TEN at NYG",
+        "time": "Q4 0:44",
+        "type": "Pass Reception",
+        "text": "(Shotgun) C.Ward pass short left to E.Ayomanor to NYG 7 for 11 yards (J.Pinnock).",
+        "delta": -28.449999999999996,
+        "swing": 28.449999999999996,
+        "benefit": "TEN",
+        "before": 64.92,
+        "after": 36.47,
+        "scoring": false,
+        "scoreBefore": {
+          "home": 12,
+          "away": 7
+        },
+        "scoreAfter": {
+          "home": 12,
+          "away": 7
+        },
+        "quarter": 4,
+        "cleanText": "(Shotgun) C.Ward pass short left to E.Ayomanor to NYG 7 for 11 yards (J.Pinnock).",
+        "isRun": false,
+        "source": "audits/epa_espn_401872956.json",
+        "wallclock": "2026-09-27T19:58:08Z",
+        "rank": 10
+      },
+      "median": 2.0100000000000007
+    },
+    {
+      "type": "Pass Incompletion",
+      "n": 377,
+      "leader": {
+        "id": "4018729604489",
+        "game": "401872960",
+        "match": "BAL at DAL",
+        "time": "Q4 0:14",
+        "type": "Pass Incompletion",
+        "text": "D.Prescott pass incomplete short right to G.Pickens.",
+        "delta": -13.270000000000003,
+        "swing": 13.270000000000003,
+        "benefit": "BAL",
+        "before": 54.81,
+        "after": 41.54,
+        "scoring": false,
+        "scoreBefore": {
+          "home": 28,
+          "away": 31
+        },
+        "scoreAfter": {
+          "home": 28,
+          "away": 31
+        },
+        "quarter": 4,
+        "cleanText": "D.Prescott pass incomplete short right to G.Pickens.",
+        "isRun": false,
+        "source": "audits/epa_espn_401872960.json",
+        "wallclock": "2026-09-27T23:40:20Z",
+        "rank": 38
+      },
+      "median": 1.8199999999999994
+    },
+    {
+      "type": "Sack",
+      "n": 53,
+      "leader": {
+        "id": "4018729493684",
+        "game": "401872949",
+        "match": "CAR at CLE",
+        "time": "Q4 9:38",
+        "type": "Sack",
+        "text": "(Shotgun) D.Watson sacked at CAR 38 for -10 yards (T.Gipson).",
+        "delta": -12.869999999999997,
+        "swing": 12.869999999999997,
+        "benefit": "CAR",
+        "before": 50.6,
+        "after": 37.730000000000004,
+        "scoring": false,
+        "scoreBefore": {
+          "home": 10,
+          "away": 12
+        },
+        "scoreAfter": {
+          "home": 10,
+          "away": 12
+        },
+        "quarter": 4,
+        "cleanText": "(Shotgun) D.Watson sacked at CAR 38 for -10 yards (T.Gipson).",
+        "isRun": false,
+        "source": "audits/epa_espn_401872949.json",
+        "wallclock": "2026-09-27T19:43:03Z",
+        "rank": 47
+      },
+      "median": 3.9200000000000013
+    },
+    {
+      "type": "Punt",
+      "n": 109,
+      "leader": {
+        "id": "4018729512525",
+        "game": "401872951",
+        "match": "HOU at IND",
+        "time": "Q3 10:01",
+        "type": "Punt",
+        "text": "K.Kroeger punts 67 yards to IND 28, Center-A.Brinkman, out of bounds.",
+        "delta": -4.670000000000007,
+        "swing": 4.670000000000007,
+        "benefit": "HOU",
+        "before": 75.77000000000001,
+        "after": 71.1,
+        "scoring": false,
+        "scoreBefore": {
+          "home": 13,
+          "away": 7
+        },
+        "scoreAfter": {
+          "home": 13,
+          "away": 7
+        },
+        "quarter": 3,
+        "cleanText": "K.Kroeger punts 67 yards to IND 28, Center-A.Brinkman, out of bounds.",
+        "isRun": false,
+        "source": "audits/epa_espn_401872951.json",
+        "wallclock": "2026-09-27T18:54:49Z",
+        "rank": 330
+      },
+      "median": 0.7400000000000004
+    },
+    {
+      "type": "Kickoff",
+      "n": 159,
+      "leader": {
+        "id": "4018729494301",
+        "game": "401872949",
+        "match": "CAR at CLE",
+        "time": "Q4 1:48",
+        "type": "Kickoff",
+        "text": "A.Szmyt kicks 59 yards from CLV 35 to CAR 6. D.Moore to CAR 22 for 16 yards (M.Corley; E.McNeil-Warren).",
+        "delta": 9.049999999999992,
+        "swing": 9.049999999999992,
+        "benefit": "CLE",
+        "before": 65.88000000000001,
+        "after": 74.92999999999999,
+        "scoring": false,
+        "scoreBefore": {
+          "home": 21,
+          "away": 18
+        },
+        "scoreAfter": {
+          "home": 21,
+          "away": 18
+        },
+        "quarter": 4,
+        "cleanText": "A.Szmyt kicks 59 yards from CLV 35 to CAR 6. D.Moore to CAR 22 for 16 yards (M.Corley; E.McNeil-Warren).",
+        "isRun": false,
+        "source": "audits/epa_espn_401872949.json",
+        "wallclock": "2026-09-27T20:13:02Z",
+        "rank": 105
+      },
+      "median": 1.5699999999999936
+    }
+  ],
+  "manifest": [
+    {
+      "path": "audits/epa_espn_401872948.json",
+      "sha256": "4324e93e002feeeea7e9ce620d6898196c1c11bd0142743384dca33710f3c934"
+    },
+    {
+      "path": "audits/epa_espn_401872949.json",
+      "sha256": "97010e21b724d37b82222cfe11e6c98377ffa5a705a0e6473a8a4ca788641b8c"
+    },
+    {
+      "path": "audits/epa_espn_401872950.json",
+      "sha256": "f5420314b112baf6fd3d90aee60947e5e137c2f038efdb2ea8a71098d54f58f9"
+    },
+    {
+      "path": "audits/epa_espn_401872951.json",
+      "sha256": "c85b76bef5eecd32b32460aae1397ea32d20766d297421665616df0c5bc3b7b7"
+    },
+    {
+      "path": "audits/epa_espn_401872952.json",
+      "sha256": "e1fc5cb4a56d7f4dcfb086316c5b24b3a5063def0ad94ba64984e26f9abe5e76"
+    },
+    {
+      "path": "audits/epa_espn_401872953.json",
+      "sha256": "b4020f143218ecb1f6cc99952b8dccab7ff823da23e21d3bb609c1a972c78134"
+    },
+    {
+      "path": "audits/epa_espn_401872954.json",
+      "sha256": "d47b846be317a3e4f3b33907edd5b07fe5f57c2b70c779fa294c250e447c6fd0"
+    },
+    {
+      "path": "audits/epa_espn_401872955.json",
+      "sha256": "1c677a6ac4a99877e874f86917f7ec6c4d50b5264ea94886b5a6555087dccdb2"
+    },
+    {
+      "path": "audits/epa_espn_401872956.json",
+      "sha256": "2c8e2a73e8352f59e1975d03ff5e555394f087a94b33a54cac331aabcb468d7f"
+    },
+    {
+      "path": "audits/epa_espn_401872957.json",
+      "sha256": "23b389b521e31f1213f2b9d97fc087f46a316633c8c37250e7c4113a7fb66ae4"
+    },
+    {
+      "path": "audits/epa_espn_401872958.json",
+      "sha256": "d05e847b985270aae17f1ffdd064851d2df520d6f75734307c0c06e3023dd269"
+    },
+    {
+      "path": "audits/epa_espn_401872959.json",
+      "sha256": "7f6641525a788833cbd79be87fe61b20e628f5644ade71b52099e32ca739e70f"
+    },
+    {
+      "path": "audits/epa_espn_401872960.json",
+      "sha256": "79fe77a8dd6b2488c76e08307e29a3acf78c074ef2d7ea4fb2eded016f7f76ee"
+    },
+    {
+      "path": "audits/epa_espn_401872961.json",
+      "sha256": "de825cb9cbc42454080d5cca8ee1f8920cba1e7e134d7acac180105a3a09a5fa"
+    },
+    {
+      "path": "audits/epa_espn_401872962.json",
+      "sha256": "a7d9590719fb33f519c28836a6b3eb6f1c59ae040badebd49b858ab12cea4847"
+    },
+    {
+      "path": "audits/epa_espn_401872963.json",
+      "sha256": "beaadeb50a446407ccf53c1c64b11c9a70c22b019bc641c90cfbdefffdd49ff5"
+    }
+  ],
+  "ordinaryNonScoring": [
+    {
+      "id": "4018729564026",
+      "game": "401872956",
+      "match": "TEN at NYG",
+      "time": "Q4 0:44",
+      "type": "Pass Reception",
+      "text": "(Shotgun) C.Ward pass short left to E.Ayomanor to NYG 7 for 11 yards (J.Pinnock).",
+      "delta": -28.449999999999996,
+      "swing": 28.449999999999996,
+      "benefit": "TEN",
+      "before": 64.92,
+      "after": 36.47,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 12,
+        "away": 7
+      },
+      "scoreAfter": {
+        "home": 12,
+        "away": 7
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) C.Ward pass short left to E.Ayomanor to NYG 7 for 11 yards (J.Pinnock).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872956.json",
+      "wallclock": "2026-09-27T19:58:08Z",
+      "rank": 10
+    },
+    {
+      "id": "4018729604025",
+      "game": "401872960",
+      "match": "BAL at DAL",
+      "time": "Q4 1:54",
+      "type": "Pass Reception",
+      "text": " (Shotgun) L.Jackson pass short left to Z.Flowers to DAL 2 for 14 yards (D.Winters).",
+      "delta": -27.470000000000006,
+      "swing": 27.470000000000006,
+      "benefit": "BAL",
+      "before": 60.650000000000006,
+      "after": 33.18,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 28,
+        "away": 24
+      },
+      "scoreAfter": {
+        "home": 28,
+        "away": 24
+      },
+      "quarter": 4,
+      "cleanText": " (Shotgun) L.Jackson pass short left to Z.Flowers to DAL 2 for 14 yards (D.Winters).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872960.json",
+      "wallclock": "2026-09-27T23:24:26Z",
+      "rank": 11
+    },
+    {
+      "id": "4018729554575",
+      "game": "401872955",
+      "match": "SEA at WSH",
+      "time": "Q4 1:55",
+      "type": "Rush",
+      "text": "(Shotgun) R.White right end to SEA 47 for 19 yards (J.Jobe).",
+      "delta": 22.14999999999999,
+      "swing": 22.14999999999999,
+      "benefit": "WSH",
+      "before": 61.660000000000004,
+      "after": 83.81,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 33,
+        "away": 31
+      },
+      "scoreAfter": {
+        "home": 33,
+        "away": 31
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) R.White right end to SEA 47 for 19 yards (J.Jobe).",
+      "isRun": true,
+      "source": "audits/epa_espn_401872955.json",
+      "wallclock": "2026-09-27T20:21:38Z",
+      "rank": 17
+    },
+    {
+      "id": "4018729624372",
+      "game": "401872962",
+      "match": "LAR at DEN",
+      "time": "Q4 3:26",
+      "type": "Pass Reception",
+      "text": "(Shotgun) B.Nix pass short right to P.Bryant to LA 36 for 39 yards (K.Curl).",
+      "delta": 21.4,
+      "swing": 21.4,
+      "benefit": "DEN",
+      "before": 18.98,
+      "after": 40.38,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 23,
+        "away": 26
+      },
+      "scoreAfter": {
+        "home": 23,
+        "away": 26
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) B.Nix pass short right to P.Bryant to LA 36 for 39 yards (K.Curl).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872962.json",
+      "wallclock": "2026-09-28T03:27:26Z",
+      "rank": 18
+    },
+    {
+      "id": "4018729624997",
+      "game": "401872962",
+      "match": "LAR at DEN",
+      "time": "Q4 0:16",
+      "type": "Pass Reception",
+      "text": "(Shotgun) M.Stafford pass deep right to K.Williams to DEN 14 for 20 yards (D.Key).",
+      "delta": -21.249999999999993,
+      "swing": 21.249999999999993,
+      "benefit": "LAR",
+      "before": 84.72,
+      "after": 63.470000000000006,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 30,
+        "away": 26
+      },
+      "scoreAfter": {
+        "home": 30,
+        "away": 26
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) M.Stafford pass deep right to K.Williams to DEN 14 for 20 yards (D.Key).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872962.json",
+      "wallclock": "2026-09-28T03:51:36Z",
+      "rank": 19
+    },
+    {
+      "id": "4018729513835",
+      "game": "401872951",
+      "match": "HOU at IND",
+      "time": "Q4 1:43",
+      "type": "Pass Reception",
+      "text": "(Shotgun) D.Jones pass deep middle to L.Treadwell to HST 45 for 20 yards (C.Bullock).",
+      "delta": 18.880000000000003,
+      "swing": 18.880000000000003,
+      "benefit": "IND",
+      "before": 36.230000000000004,
+      "after": 55.11000000000001,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 16,
+        "away": 17
+      },
+      "scoreAfter": {
+        "home": 16,
+        "away": 17
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) D.Jones pass deep middle to L.Treadwell to HST 45 for 20 yards (C.Bullock).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872951.json",
+      "wallclock": "2026-09-27T19:56:02Z",
+      "rank": 20
+    },
+    {
+      "id": "4018729494617",
+      "game": "401872949",
+      "match": "CAR at CLE",
+      "time": "Q4 0:37",
+      "type": "Pass Reception",
+      "text": "(Shotgun) B.Young pass deep middle to B.Tremayne to CAR 42 for 20 yards (C.Schwesinger) [M.Collins].",
+      "delta": -16.889999999999993,
+      "swing": 16.889999999999993,
+      "benefit": "CAR",
+      "before": 98.4,
+      "after": 81.51,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 21,
+        "away": 18
+      },
+      "scoreAfter": {
+        "home": 21,
+        "away": 18
+      },
+      "quarter": 4,
+      "cleanText": "(Shotgun) B.Young pass deep middle to B.Tremayne to CAR 42 for 20 yards (C.Schwesinger) [M.Collins].",
+      "isRun": false,
+      "source": "audits/epa_espn_401872949.json",
+      "wallclock": "2026-09-27T20:23:41Z",
+      "rank": 23
+    },
+    {
+      "id": "4018729503591",
+      "game": "401872950",
+      "match": "CIN at PIT",
+      "time": "Q4 6:16",
+      "type": "Pass Reception",
+      "text": "A.Rodgers pass short right to D.Washington to CIN 32 for 47 yards (K.Dugger).",
+      "delta": 15.159999999999997,
+      "swing": 15.159999999999997,
+      "benefit": "PIT",
+      "before": 47.58,
+      "after": 62.739999999999995,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 27,
+        "away": 27
+      },
+      "scoreAfter": {
+        "home": 27,
+        "away": 27
+      },
+      "quarter": 4,
+      "cleanText": "A.Rodgers pass short right to D.Washington to CIN 32 for 47 yards (K.Dugger).",
+      "isRun": false,
+      "source": "audits/epa_espn_401872950.json",
+      "wallclock": "2026-09-27T19:54:07Z",
+      "rank": 26
+    },
+    {
+      "id": "4018729614358",
+      "game": "401872961",
+      "match": "LV at NO",
+      "time": "Q4 3:01",
+      "type": "Rush",
+      "text": "(No Huddle, Shotgun) A.Kamara up the middle to LV 20 for no gain (M.Koonce).",
+      "delta": -14.639999999999997,
+      "swing": 14.639999999999997,
+      "benefit": "LV",
+      "before": 26.919999999999998,
+      "after": 12.280000000000001,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 27,
+        "away": 35
+      },
+      "scoreAfter": {
+        "home": 27,
+        "away": 35
+      },
+      "quarter": 4,
+      "cleanText": "(No Huddle, Shotgun) A.Kamara up the middle to LV 20 for no gain (M.Koonce).",
+      "isRun": true,
+      "source": "audits/epa_espn_401872961.json",
+      "wallclock": "2026-09-27T23:26:22Z",
+      "rank": 27
+    },
+    {
+      "id": "4018729604327",
+      "game": "401872960",
+      "match": "BAL at DAL",
+      "time": "Q4 1:14",
+      "type": "Pass Reception",
+      "text": " (No Huddle, Shotgun) D.Prescott pass short left to R.Flournoy pushed ob at BLT 29 for 9 yards (C.Rivers) [T.Hendrickson].",
+      "delta": 14.41,
+      "swing": 14.41,
+      "benefit": "DAL",
+      "before": 37.41,
+      "after": 51.82,
+      "scoring": false,
+      "scoreBefore": {
+        "home": 28,
+        "away": 31
+      },
+      "scoreAfter": {
+        "home": 28,
+        "away": 31
+      },
+      "quarter": 4,
+      "cleanText": " (No Huddle, Shotgun) D.Prescott pass short left to R.Flournoy pushed ob at BLT 29 for 9 yards (C.Rivers) [T.Hendrickson].",
+      "isRun": false,
+      "source": "audits/epa_espn_401872960.json",
+      "wallclock": "2026-09-27T23:34:19Z",
+      "rank": 28
+    }
+  ],
+  "newNonScoring": 7
+}

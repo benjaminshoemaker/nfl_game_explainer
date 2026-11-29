@@ -558,3 +558,47 @@ for debugging. Use **Stop marking as internal** to undo it. This applies across
 open tabs, persists between visits, and must be set separately per browser/device.
 Clearing site storage removes it. It does not relabel historical events. The
 settings page itself sends no analytics and is not linked in public navigation.
+
+## Around the NFL
+
+Open `/around-the-nfl` with `npm run dev` and run `.venv/bin/python local_server.py`
+in a second terminal. The page defaults to ESPN's current week and refreshes
+unfinished weeks every minute, completed weeks every five minutes. Use the week
+selector to browse the current season, including postseason rounds. Selections
+are shareable, for example `/around-the-nfl?seasontype=2&week=3`.
+
+`GET /api/notable_plays` discovers the current season/week. Optional `week` and
+`seasontype` parameters select a week within ESPN's current season. This endpoint
+collects summary feeds with at most eight concurrent requests and computes
+rankings through the canonical play-feed parser. It does not generate AI text
+or run EPA inference. Dynamic summaries use factual templates from the final
+source ruling: player, action, yardage, field position and clock when available.
+Full player names are resolved from the game box score when unambiguous; missing
+or ambiguous names retain their source initials. Cards show the pre-play score,
+clock and down/distance, changed post-play scores, and explicitly labeled win
+probability changes in percentage points.
+Unsupported events retain a neutral label with expandable source details.
+Sequences describe the full five-play progression, grouping consecutive passes
+or runs and retaining scores, possession changes, penalties and clock stops.
+They are fixed-length windows, not necessarily full drives. Transient source
+score glitches exclude both affected WP transitions and produce a partial-total
+warning under Coverage & ranking notes → Data status. Ordering and WP validation
+are shared with game reports; source-conflict plays remain inspectable there
+with their reason, but without a misleading numeric WP change.
+
+Weekly responses are cached for 30 seconds per Python process and advertise a
+30-second CDN cache lifetime. Matching game feeds are reused for 30 seconds while
+unfinished and five minutes after completion; score/status/clock disagreements
+force a refetch. This is request-driven polling, not a continuously running
+collector or a durable cross-worker store. No database or API key is required.
+
+The page retains the original two-column presentation, with a compact week/status
+bar. Default sequences show the top three ranked windows, excluding all top-ten individual swings; play types show designed
+rushes, sacks and punts when available. Expand each section to see the full list.
+Incomplete coverage remains visible above the rankings and beside affected game
+totals; detailed per-game diagnostics are in the footer's Data status section.
+Failed client refreshes retain the previous result for the same week. Changing
+weeks clears the old display and cancels its request. Failed game refreshes may
+retain a labeled stale total, but stale/unavailable games are excluded from play
+rankings. The page never substitutes the old Week 3 snapshot for live data.
+`src/data/notable-week-2026-03.json` is retained only as a regression-test fixture.

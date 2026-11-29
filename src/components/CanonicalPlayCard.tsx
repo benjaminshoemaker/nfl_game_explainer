@@ -35,10 +35,10 @@ export function CanonicalPlayCard({ play, home, away, epaPending = false }: { pl
       value: `${play.scoreChange.team} +${play.scoreChange.points}`,
     });
   }
-  const delta = play.homeWpDelta;
+  const delta = play.wpAttributionUncertain ? null : play.homeWpDelta;
   const benefited = delta === null ? null : delta >= 0 ? home : away;
   const magnitude = delta === null ? null : Math.abs(delta);
-  const wp = magnitude === null ? 'Unavailable' : magnitude === 0 ? 'No measured change'
+  const wp = play.wpAttributionUncertain ? 'Unavailable — source conflict' : magnitude === null ? 'Unavailable' : magnitude === 0 ? 'No measured change'
     : `${benefited?.abbr} +${magnitude < .001 ? '<0.1' : (magnitude * 100).toFixed(1)} pp`;
   const showRange = magnitude !== null && magnitude >= .1 && play.homeWpBefore !== null && play.homeWpAfter !== null;
   const wpBefore = play.homeWpBefore !== null ? (benefited?.id === home.id ? play.homeWpBefore : 1 - play.homeWpBefore) : null;
@@ -59,7 +59,7 @@ export function CanonicalPlayCard({ play, home, away, epaPending = false }: { pl
       <div className={styles.metric}><span>Play EPA</span><strong>{epa}</strong>{epaPending && <small>May appear after the next play.</small>}</div>
       <div className={styles.metric}><span>Win probability change</span><strong>{wp}</strong>
         {showRange && wpBefore !== null && wpAfter !== null && <small>{percent(wpBefore)} → {percent(wpAfter)}</small>}
-        {play.wpAttributionUncertain && <small>ESPN updated win probability after the preceding score; this change may include that update.</small>}
+        {play.wpAttributionUncertain && <small>{play.wpUncertaintyReason || 'Source data does not support attributing this probability change to this play.'}</small>}
       </div>
     </div>
   </article>;

@@ -78,3 +78,36 @@ def test_api_factor_events_resolve_to_canonical_source_play(monkeypatch):
             for event in events:
                 if event.get('source_play_id'):
                     assert event['source_play_id'] in by_id, (category, event)
+
+
+def test_sequence_order_precedes_adjacency_and_preserves_drive_team():
+    raw = json.loads((ROOT / 'tests/fixtures/wp-order-and-terminal.json').read_text())['401873048']
+    probabilities = {p['playId']: p for p in raw['winprobability']}
+    plays = build_play_feed(raw, probabilities, None)
+    ids = [p['id'] for p in plays]
+    assert ids.index('4018730483705') < ids.index('4018730483718')
+    run = next(p for p in plays if p['id'] == '4018730483730')
+    assert round(run['homeWpDelta'] * 100, 2) == -.33
+    assert run['sourceTeam'] == 'SEA'
+    # Duplicate current-drive entries do not create extra transitions.
+    raw['drives']['current'] = raw['drives']['previous'][-1]
+    assert [p['id'] for p in build_play_feed(raw, probabilities, None)] == ids
+
+
+def test_terminal_validation_is_canonical_and_preserves_raw_evidence():
+    from api.lib.notable_plays import summarize_game
+    raw = json.loads((ROOT / 'tests/fixtures/wp-order-and-terminal.json').read_text())['401873039']
+    probabilities = {p['playId']: p for p in raw['winprobability']}
+    feed = build_play_feed(raw, probabilities, None)
+    bad = next(p for p in feed if p['id'] == '4018730394973')
+    assert bad['wpAttributionUncertain'] is True
+    assert 'final score' in bad['wpUncertaintyReason']
+    assert bad['homeWpAfter'] == 0
+    assert round(bad['homeWpDelta'], 4) == -.8877
+    rows, _, info = summarize_game(raw, '401873039')
+    assert bad['id'] not in {p['id'] for p in rows}
+    assert bad['wpUncertaintyReason'] in info['warnings']
+    # An ongoing game must not be judged against a temporary scoreboard lead.
+    raw['header']['competitions'][0]['status']['type'].update(state='in',completed=False)
+    live = build_play_feed(raw, probabilities, None)
+    assert not next(p for p in live if p['id'] == bad['id'])['wpAttributionUncertain']

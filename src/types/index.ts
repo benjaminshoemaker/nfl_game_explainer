@@ -119,6 +119,7 @@ export interface CanonicalPlay {
   homeWpAfter: number | null;
   homeWpDelta: number | null;
   wpAttributionUncertain?: boolean;
+  wpUncertaintyReason?: string | null;
   epa: number | null;
   penalty: { team: string | null; type: string; status: string; yards: number | null; note: string | null } | null;
   scoreChange: { team: string | null; points: number; non_offensive: boolean } | null;

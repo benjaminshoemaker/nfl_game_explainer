@@ -1,0 +1,35 @@
+{
+  "plays": {
+    "4018729564070": "Holland’s interception closes the door",
+    "4018729624110": "Hufanga takes it 66 yards the other way",
+    "4018729604594": "Loop wins it from 56 yards",
+    "4018729503908": "Pittsburgh gets the ball—and the game",
+    "4018729494259": "Cleveland scores, then converts for two",
+    "4018729554262": "Washington turns a pick into six",
+    "4018729513947": "Shrader puts Indianapolis in front",
+    "4018729624246": "A 48-yard answer for the Rams",
+    "4018729543619": "Wilson’s touchdown pulls the Jets back in",
+    "4018729564026": "Tennessee reaches the seven-yard line"
+  },
+  "sequences": {
+    "4018729494259|4018729494301|4018729494324|4018729494347|4018729494377": "Cleveland scores, then closes down Carolina",
+    "4018729624066|4018729624088|4018729624110|4018729624153|4018729624176": "A pick-six flips the Rams–Broncos game",
+    "4018729613976|4018729614001|4018729614049|4018729614071|4018729614095": "Las Vegas turns a takeaway into seven",
+    "4018729503821|4018729503853|4018729503878|4018729503908|4018729503938": "Pittsburgh survives Cincinnati’s last advance",
+    "4018729604227|4018729604244|4018729604274|4018729604297|4018729604327": "Dallas changes its chances in 16 seconds",
+    "4018729603302|4018729603352|4018729603374|4018729603396|4018729603421": "A goal-line stop becomes a Dallas drive",
+    "4018729513552|4018729513585|4018729513607|4018729513634|4018729513662": "Houston takes the ball and advances",
+    "4018729554236|4018729554262|4018729554316|4018729554339|4018729554374": "Seattle responds after the pick-six",
+    "4018729503501|4018729503521|4018729503566|4018729503591|4018729503616": "Pittsburgh breaks out of its own end",
+    "4018729493831|4018729493853|4018729493875|4018729493897|4018729493922": "Carolina builds a touchdown drive"
+  },
+  "descriptions": {
+    "4018729554575": "Rachaad White gains 19 yards with less than two minutes left.",
+    "4018729564026": "Cam Ward finds Elic Ayomanor for 11 yards to the Giants’ seven.",
+    "4018729604489": "An incomplete Prescott pass shifts the odds toward Baltimore.",
+    "4018729493684": "A 10-yard sack of Deshaun Watson shifts the odds toward Carolina.",
+    "4018729512525": "Houston’s 67-yard punt goes out at the Indianapolis 28.",
+    "4018729494301": "Carolina starts at its own 22 after Cleveland’s late touchdown.",
+    "4018729564070": "With Tennessee at the Giants’ seven-yard line, Jevon Holland intercepts Cam Ward in the end zone. New York holds on, 12–7."
+  }
+}

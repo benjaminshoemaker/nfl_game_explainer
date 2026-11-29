@@ -216,10 +216,10 @@ export function GameExplorer({ game, scope, home, away }: { game: GameResponse; 
   const impactReady = rankableCount >= 20 && impact.length >= 3;
   const filteredPlays = plays.filter(play => (quarterFilter === 'all' || String(play.quarter) === quarterFilter)
     && (teamFilter === 'all' || play.sourceTeam === teamFilter)
-    && (benefitFilter === 'all' || (play.homeWpDelta !== null && (benefitFilter === 'none' ? play.homeWpDelta === 0 : benefitFilter === home.abbr ? play.homeWpDelta > 0 : play.homeWpDelta < 0)))
+    && (benefitFilter === 'all' || (!play.wpAttributionUncertain && play.homeWpDelta !== null && (benefitFilter === 'none' ? play.homeWpDelta === 0 : benefitFilter === home.abbr ? play.homeWpDelta > 0 : play.homeWpDelta < 0)))
     && (typeFilter === 'all' || playTypeGroup(play) === typeFilter)
     && (outcomeFilter === 'all' || (outcomeFilter === 'score' ? !!play.scoreChange : outcomeFilter === 'penalty' ? !!play.penalty : outcomeFilter === 'turnover' ? /interception|fumble recovery \(opponent\)/i.test(play.type) : play.down === 4 && !/timeout|end of|warning/i.test(play.type))));
-  if (playSort === 'wp') filteredPlays.sort((a, b) => (b.homeWpDelta === null ? -1 : Math.abs(b.homeWpDelta)) - (a.homeWpDelta === null ? -1 : Math.abs(a.homeWpDelta)));
+  if (playSort === 'wp') filteredPlays.sort((a, b) => (b.wpAttributionUncertain || b.homeWpDelta === null ? -1 : Math.abs(b.homeWpDelta)) - (a.wpAttributionUncertain || a.homeWpDelta === null ? -1 : Math.abs(a.homeWpDelta)));
   else if (playSort === 'game' && game.status === 'in-progress') filteredPlays.reverse();
   const homeScore = scoreFor(game, home), awayScore = scoreFor(game, away);
   const winner = homeScore === awayScore ? null : homeScore > awayScore ? home : away;

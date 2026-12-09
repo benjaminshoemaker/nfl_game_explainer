@@ -1,0 +1,49 @@
+{
+  "metrics": {
+    "model": {
+      "games": 0,
+      "rmse": null,
+      "mae": null,
+      "winnerCorrect": 0,
+      "winnerGames": 0,
+      "tiesExcluded": 0
+    },
+    "pointBaseline": {
+      "games": 0,
+      "rmse": null,
+      "mae": null,
+      "winnerCorrect": 0,
+      "winnerGames": 0,
+      "tiesExcluded": 0
+    },
+    "vegas": {
+      "games": 0,
+      "rmse": null,
+      "mae": null,
+      "winnerCorrect": 0,
+      "winnerGames": 0,
+      "tiesExcluded": 0
+    }
+  },
+  "games": [],
+  "pending": [
+    "2026_14_MIN_NE",
+    "2026_14_TB_BAL",
+    "2026_14_NO_CAR",
+    "2026_14_KC_CIN",
+    "2026_14_ATL_CLE",
+    "2026_14_TEN_DET",
+    "2026_14_CHI_MIA",
+    "2026_14_DEN_NYJ",
+    "2026_14_IND_PHI",
+    "2026_14_HOU_WAS",
+    "2026_14_LAC_LV",
+    "2026_14_NYG_SEA",
+    "2026_14_LA_SF",
+    "2026_14_BUF_GB",
+    "2026_14_PIT_JAX"
+  ],
+  "missingClosingLine": [],
+  "totalForecasts": 15,
+  "comparison": "Identical completed games with finite nflverse closing spread_line; positive = home favored. Winner accuracy excludes tied outcomes; a pick-em predicts neither winner."
+}

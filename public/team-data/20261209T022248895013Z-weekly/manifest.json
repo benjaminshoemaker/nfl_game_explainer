@@ -1,0 +1,95 @@
+{
+  "status": "complete",
+  "mode": "weekly",
+  "season": 2026,
+  "throughWeek": 13,
+  "createdAt": "2026-12-09T02:22:48.895013+00:00",
+  "publishedAt": "2026-12-09T02:22:52.596318+00:00",
+  "inputs": [
+    {
+      "path": "/home/runner/work/nfl-game-explainer-publisher/nfl-game-explainer-publisher/state/weekly-archive/20261209T022248895013Z-weekly/sources/games.csv",
+      "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+      "sha256": "b10ad17ce650c3b5cfd63b57f2cb7fcb027a40772cbc55e09ebcd5d649c9133b",
+      "archivedAt": "2026-12-09T02:22:48.978624+00:00",
+      "acquisition": "download"
+    },
+    {
+      "path": "/home/runner/work/nfl-game-explainer-publisher/nfl-game-explainer-publisher/state/weekly-archive/20261209T022248895013Z-weekly/sources/teams.csv",
+      "url": "https://raw.githubusercontent.com/nflverse/nflverse-pbp/master/teams_colors_logos.csv",
+      "sha256": "4eab559fcf89cb4eaf61cb63a88abc47b01b6c9049187c59f3efe95888c3d048",
+      "archivedAt": "2026-12-09T02:22:49.126499+00:00",
+      "acquisition": "download"
+    },
+    {
+      "path": "/home/runner/work/nfl-game-explainer-publisher/nfl-game-explainer-publisher/state/weekly-archive/20261209T022248895013Z-weekly/sources/pbp_2024.parquet",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.parquet",
+      "sha256": "01c6467c21672ef192dcd1cff42604be378dcda4fa7476f3d0f7c0e509775a3f",
+      "archivedAt": "2026-12-09T02:22:49.739520+00:00",
+      "acquisition": "download"
+    },
+    {
+      "path": "/home/runner/work/nfl-game-explainer-publisher/nfl-game-explainer-publisher/state/weekly-archive/20261209T022248895013Z-weekly/sources/pbp_2025.parquet",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.parquet",
+      "sha256": "4137176d4fd558c95a9d857509452ac22c1b3d043a963471aff5fb66c666c7ce",
+      "archivedAt": "2026-12-09T02:22:50.078507+00:00",
+      "acquisition": "download"
+    },
+    {
+      "path": "/home/runner/work/nfl-game-explainer-publisher/nfl-game-explainer-publisher/state/weekly-archive/20261209T022248895013Z-weekly/sources/pbp_2026.parquet",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet",
+      "sha256": "23b879079d9113e02759e5fbaf62efc4de023c2a2d8634b9930fbfbe9c1971bd",
+      "archivedAt": "2026-12-09T02:22:50.382491+00:00",
+      "acquisition": "download"
+    }
+  ],
+  "coverage": {
+    "season": 2026,
+    "throughWeek": 13,
+    "games": 193,
+    "expected": 193,
+    "teams": 32,
+    "scoring": 193,
+    "coverage": {
+      "success_rate": {
+        "teamGames": 386,
+        "rankedTeams": 32
+      },
+      "yards_per_play": {
+        "teamGames": 386,
+        "rankedTeams": 32
+      },
+      "explosive_rate": {
+        "teamGames": 386,
+        "rankedTeams": 32
+      },
+      "points_per_trip": {
+        "teamGames": 386,
+        "rankedTeams": 32
+      },
+      "turnovers": {
+        "teamGames": 382,
+        "rankedTeams": 28
+      },
+      "field_position": {
+        "teamGames": 385,
+        "rankedTeams": 30
+      },
+      "penalties": {
+        "teamGames": 386,
+        "rankedTeams": 32
+      },
+      "non_offensive_points": {
+        "teamGames": 386,
+        "rankedTeams": 32
+      }
+    },
+    "reasons": {
+      "ambiguous_fumble_loss": 4,
+      "missing_or_conflicting_drive_start": 1
+    },
+    "errors": {}
+  },
+  "archive": "weekly-archive/20261209T022248895013Z-weekly",
+  "predictionCount": 15,
+  "featurePolicy": "Completed games through prior week only; no odds, future outcomes or confirmed target-game QB"
+}

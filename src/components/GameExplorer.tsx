@@ -211,9 +211,8 @@ export function GameExplorer({ game, scope, home, away }: { game: GameResponse; 
         : split === 'outcome' ? ['Touchdown', 'Field goal', 'No points'] : presentGroups;
   const visibleEvents = eventFilter ? events.filter(event => eventGroup(event, split) === eventFilter) : events;
   const rankableCount = plays.filter(isRankablePlay).length;
-  const impact = plays.filter(p => isRankablePlay(p) && !p.wpAttributionUncertain && p.homeWpDelta !== null && Math.abs(p.homeWpDelta) >= .05)
+  const impact = plays.filter(p => isRankablePlay(p) && !p.wpAttributionUncertain && p.homeWpDelta !== null)
     .sort((a, b) => Math.abs(b.homeWpDelta!) - Math.abs(a.homeWpDelta!));
-  const impactReady = rankableCount >= 20 && impact.length >= 3;
   const filteredPlays = plays.filter(play => (quarterFilter === 'all' || String(play.quarter) === quarterFilter)
     && (teamFilter === 'all' || play.sourceTeam === teamFilter)
     && (benefitFilter === 'all' || (!play.wpAttributionUncertain && play.homeWpDelta !== null && (benefitFilter === 'none' ? play.homeWpDelta === 0 : benefitFilter === home.abbr ? play.homeWpDelta > 0 : play.homeWpDelta < 0)))
@@ -362,7 +361,7 @@ export function GameExplorer({ game, scope, home, away }: { game: GameResponse; 
       <div className={styles.sectionHead}><h2>Plays</h2><details className={styles.playGlossary}><summary>About WP and EPA</summary><p>WP is win probability; pp means percentage points. EPA estimates points added by a play and may become available after the next play.</p></details></div>
       <section className={styles.tapeGrid} aria-label="Game play browser">
         <article className={styles.panel}><div className={styles.panelHead}><h3 title="Ranked by absolute win probability change">Most impactful</h3></div>
-          {impactReady ? impact.slice(0, 5).map((play, index) => <div className={styles.eventEntry} key={play.id}><div className={styles.entryContext}><span>{String(index + 1).padStart(2, '0')}</span><button onClick={() => { setQuarterFilter('all'); setTeamFilter('all'); setBenefitFilter('all'); setTypeFilter('all'); setOutcomeFilter('all'); setPlaySort('game'); const playIndex = plays.findIndex(item => item.id === play.id); setPlayLimit(Math.max(20, game.status === 'in-progress' ? plays.length - playIndex : playIndex + 1)); setFocusedPlay(play.id); }}>Show in all plays ↗</button></div><CanonicalPlayCard play={play} home={home} away={away} /></div>) : <div className={styles.missing}>Available after 20 classified plays and three WP swings of 5 pp or more.</div>}
+          {rankableCount >= 20 && impact.length > 0 ? impact.slice(0, 5).map((play, index) => <div className={styles.eventEntry} key={play.id}><div className={styles.entryContext}><span>{String(index + 1).padStart(2, '0')}</span><button onClick={() => { setQuarterFilter('all'); setTeamFilter('all'); setBenefitFilter('all'); setTypeFilter('all'); setOutcomeFilter('all'); setPlaySort('game'); const playIndex = plays.findIndex(item => item.id === play.id); setPlayLimit(Math.max(20, game.status === 'in-progress' ? plays.length - playIndex : playIndex + 1)); setFocusedPlay(play.id); }}>Show in all plays ↗</button></div><CanonicalPlayCard play={play} home={home} away={away} /></div>) : <div className={styles.missing}>{rankableCount < 20 ? 'Available after 20 classified plays.' : 'No eligible plays have a measured win probability change yet.'}</div>}
         </article>
         <article className={styles.panel}><div className={styles.panelHead}><h3>All plays <span>{plays.length}</span></h3></div>
           <div className={styles.filters}><label>Quarter<select value={quarterFilter} onChange={e => { setQuarterFilter(e.target.value); setPlayLimit(20); }}><option value="all">All</option>{[1,2,3,4,5].map(q => <option key={q} value={q}>{q === 5 ? 'OT' : `Q${q}`}</option>)}</select></label>

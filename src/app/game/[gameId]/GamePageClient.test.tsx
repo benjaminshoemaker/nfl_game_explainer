@@ -201,17 +201,21 @@ describe('GamePageClient', () => {
     expect(card).not.toHaveTextContent('77.5% → 78.6%');
   });
 
-  it('renders an impactful event identically in the impact list and all plays', () => {
+  it('ranks the five largest absolute swings below five points after 20 classified plays', () => {
     const plays = Array.from({ length: 20 }, (_, index) => ({
       id: `play-${index}`, sourceTeamId: '1', sourceTeam: 'AWY', quarter: 1, clock: '10:00',
       type: 'Rush', text: `Runner gained ${index} yards.`, down: 1, distance: 10,
       ballBefore: 'AWY 25', scoreBefore: { home: 0, away: 0 }, scoreAfter: { home: 0, away: 0 },
-      homeWpBefore: .5, homeWpAfter: index === 0 ? .75 : index < 3 ? .56 : .51,
-      homeWpDelta: index === 0 ? .25 : index < 3 ? .06 : .01,
+      homeWpBefore: .5, homeWpAfter: .5 + (index % 2 ? -index : index) / 1000,
+      homeWpDelta: (index % 2 ? -index : index) / 1000,
+      wpAttributionUncertain: index === 19,
       epa: null, penalty: null, scoreChange: null,
     }));
     render(<WeekProvider><GamePageClient initialGameData={buildGame({ plays })} /></WeekProvider>);
-    const copies = document.querySelectorAll('[data-play-id="play-0"]');
+    const panel = screen.getByRole('heading', { name: 'Most impactful' }).closest('article')!;
+    expect(Array.from(panel.querySelectorAll('[data-play-id]'), card => card.getAttribute('data-play-id')))
+      .toEqual(['play-18', 'play-17', 'play-16', 'play-15', 'play-14']);
+    const copies = document.querySelectorAll('[data-play-id="play-18"]');
     expect(copies).toHaveLength(2);
     expect(copies[0].textContent).toBe(copies[1].textContent);
   });

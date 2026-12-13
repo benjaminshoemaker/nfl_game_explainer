@@ -111,3 +111,8 @@ They show the difference between the two teams' adjusted point contributions:
 left favors home, right favors away. Model influence is a separate measure of
 typical contribution size in training data, not predictive accuracy. Raw season
 rankings appear in the offense/defense comparison and may differ from the model.
+
+How are the most impactful plays ranked?
+After 20 classified plays, the game report shows up to five plays with the
+largest absolute win probability changes for either team. Any measured swing
+can qualify. Plays with missing or uncertain probability changes are excluded.

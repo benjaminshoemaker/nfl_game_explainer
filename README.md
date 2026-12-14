@@ -413,6 +413,8 @@ page; do not refit the frozen models or backdate missed forecasts.
 
 ### How it works
 
+Game reports open in Full game. Select Competitive to see only the competitive portion of the game when win probability data is available.
+
 The public `/how-it-works` page explains the eight game factors, factor counts,
 competitive scope, bar scaling, data limits, and the 2025 outcome study. It is
 linked from the game directory and each game’s factor section. The checked-in

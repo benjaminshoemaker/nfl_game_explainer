@@ -20,7 +20,7 @@ type ViewMode = 'competitive' | 'full';
 const REFRESH_INTERVAL = 60000;
 
 export function GamePageClient({ initialGameData, debugMode = false }: GamePageClientProps) {
-  const [viewMode, setViewMode] = useState<ViewMode>('competitive');
+  const [viewMode, setViewMode] = useState<ViewMode>('full');
   const [gameData, setGameData] = useState<GameResponse>(initialGameData);
   const [noNewPlays, setNoNewPlays] = useState(false);
   const lastPlayKeyRef = useRef(playFeedKey(initialGameData.plays));
@@ -32,7 +32,7 @@ export function GamePageClient({ initialGameData, debugMode = false }: GamePageC
 
   useEffect(() => {
     setGameData(initialGameData);
-    setViewMode('competitive');
+    setViewMode('full');
     setNoNewPlays(false);
     lastPlayKeyRef.current = playFeedKey(initialGameData.plays);
   }, [initialGameData]);
@@ -83,8 +83,8 @@ export function GamePageClient({ initialGameData, debugMode = false }: GamePageC
       {gameData.status !== 'pregame' && gameData.status !== 'postponed' && gameData.status !== 'canceled' && <div className={styles.scopeControls}>
         <span>{effectiveViewMode === 'competitive' || !wpFilterAvailable ? gameData.wp_filter?.description : 'Showing full-game totals'}</span>
         {wpFilterAvailable && <div role="group" aria-label="Stat scope" className={styles.scopeButtons}>
-          <button data-analytics-event="report_scope_selected" data-analytics-value="competitive" type="button" aria-pressed={viewMode === 'competitive'} onClick={() => setViewMode('competitive')}>Competitive</button>
           <button data-analytics-event="report_scope_selected" data-analytics-value="full" type="button" aria-pressed={viewMode === 'full'} onClick={() => setViewMode('full')}>Full game</button>
+          <button data-analytics-event="report_scope_selected" data-analytics-value="competitive" type="button" aria-pressed={viewMode === 'competitive'} onClick={() => setViewMode('competitive')}>Competitive</button>
         </div>}
       </div>}
     </div>

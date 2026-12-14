@@ -173,9 +173,10 @@ describe('GamePageClient', () => {
       penalty: null, scoreChange: { team: 'HOM', points: 6, non_offensive: true },
     };
     const game = buildGame({ status: 'final', plays: [play],
-      expanded_details: { '1': { Turnovers: [{ source_play_id: 'p1', type: 'Interception', text: play.text }] } },
+      expanded_details_full: { '1': { Turnovers: [{ source_play_id: 'p1', type: 'Interception', text: play.text }] } },
     });
     render(<WeekProvider><GamePageClient initialGameData={game} /></WeekProvider>);
+    expect(screen.getByRole('button', { name: 'Full game', pressed: true })).toBeInTheDocument();
     fireEvent.click(within(screen.getByRole('region', { name: 'All game factors' })).getByRole('button', { name: /Turnovers/ }));
     const cards = document.querySelectorAll('[data-play-id="p1"]');
     expect(cards).toHaveLength(2);
@@ -185,6 +186,11 @@ describe('GamePageClient', () => {
     expect(cards[0]).toHaveTextContent('Defensive pointsHOM +6');
     expect(cards[0]).toHaveTextContent('HOM +26.0 pp');
     expect(cards[0]).toHaveTextContent('31.0% → 57.0%');
+    fireEvent.click(screen.getByRole('button', { name: 'Competitive' }));
+    expect(screen.getByRole('button', { name: 'Competitive', pressed: true })).toBeInTheDocument();
+    expect(document.querySelectorAll('[data-play-id="p1"]')).toHaveLength(1);
+    fireEvent.click(screen.getByRole('button', { name: 'Full game' }));
+    expect(document.querySelectorAll('[data-play-id="p1"]')).toHaveLength(2);
   });
 
   it('keeps small WP changes visible without before-and-after percentages', () => {
